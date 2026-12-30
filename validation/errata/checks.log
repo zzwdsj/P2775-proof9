@@ -1,0 +1,31 @@
+PASS all 591 Lean module hashes and frozen C++ SHA256
+FriendInitialized.cpp 89655edc36323ca6d7c15bcd9c68658bd281ec320d4c9ffc839f4a1ca7f4d38c
+P2775-debug-parser-safe.cpp 2778e252668ff9a6b599e8804fb22a7bade1567f16047fa412ab5cf1cd88332e
+P2775-proof9-fast.cpp 93dd44374580e2b48325c6b2c6f78fa9ceda0f3b63be82e8236aff8149273967
+g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0
+compiled check.cpp -std=c++17 -O2
+matching crossed=4 net=2 ordered=2
+both Row::add k=5 cap=100 middleMin=10->100 active=[(3,9)] historical=10
+BFS free distance=42 dequeued=6924
+BFS no-first-probe distance=44 dequeued=6937
+BFS no-R3>4 distance=44 dequeued=6923
+historical #1 direct cores frozen=42 parser-safe=42
+prefixes 11/13 meet: R=7 empty={0,4,6,8,9}
+PASS witnesses 11+31=42 and 13+31=44; no R3>4 in 44
+PASS 8-step transfer R=s empty={w,a}->{w,b}
+compiled FriendInitialized.cpp -std=c++17 -O2
+compiled P2775-debug-parser-safe.cpp -std=c++17 -O2
+single h[s]=0 frozen= No solution! parser-safe= 0
+single h[s]=1 frozen= 0 parser-safe= 0
+edge h[s]=0 frozen= No solution! parser-safe= 1
+edge h[s]=1 frozen= 1 parser-safe= 1
+historical #1 frozen= 42 parser-safe= 42
+historical #2 frozen= 17 parser-safe= 17
+compiled count.cpp -std=c++17 -O2
+n=999 (stem, free, full, other, front)= (0, 332, 332, 0, 333) answer= 111232 offer= 13735841 probe/NONE/NONE= 12417796
+unmodified parser-safe wall ms incl. process and pipes: [89.61, 80.01, 68.24, 106.97, 64.27] median= 80.01
+n=999 (stem, free, full, other, front)= (114, 238, 262, 34, 349) answer= 111478 offer= 83001887 probe/NONE/NONE= 425986
+unmodified parser-safe wall ms incl. process and pipes: [352.23, 393.07, 397.5, 476.14, 402.74] median= 397.5
+n=999 (stem, free, full, other, front)= (114, 262, 238, 34, 349) answer= 111478 offer= 87954675 probe/NONE/NONE= 425986
+unmodified parser-safe wall ms incl. process and pipes: [570.87, 506.54, 475.91, 437.82, 361.74] median= 475.91
+PASS errata checks

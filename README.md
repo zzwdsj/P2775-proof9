@@ -5,11 +5,12 @@
 本仓库邀同行独立核验，尤其欢迎指出证明、模型和程序之间的缺口。
 
 ## 从这里开始
+- [公开勘误与复现](ERRATA.md)汇总核验范围、见证与日志。13 点树达到最优需要首前探，禁止首前探后仍可解，最少步数从 42 增至 44。
 - [算法篇](ALGORITHM.md)：状态、转移、压缩、复杂度估算、两个完整 C++ 版本。
 - [证明篇](PROOF-ARTICLE.md)：完整数学推导、关键引理及形式化信任边界。
-- [原始证明](PROOF.md)：proof9 原始推导。
+- [简明证明](PROOF.md)保留 proof9 原始推导，并补正在线压缩不变量。
 - [Lean 源码与说明](verified-591/READ-FIRST-FINAL-SCOPE.md)：591 个声明模块及原始 SHA256 清单，冻结 C++ 源码。
-- [验证报告](VALIDATION-REPORT.md)：Lean 4.19.0 + Std 全量复编及 C++ 独立测试。
+- [历史验证报告](VALIDATION-REPORT.md)记录公开版 Lean 4.19.0 + Std 全量复编及 C++ 独立测试。
 - [工程调试审查](debug-reviewed/DEBUG-REPORT.md)：低内存优化及手工等价性审计；[输入防护审查](debug-reviewed/DEBUG-PARSER-REPORT.md)。
 - [公开原始教学数据勘误](PUBLIC-ORIGINAL-DATA-AUDIT.md)：2009 年公开教学资料中一组合法树参考答案 20，正反向原状态 BFS 均为 44。该公开数据与当前洛谷评测文件的逐字同一性未验证；不能据此宣称官方 AC。
 
@@ -20,6 +21,8 @@
 
 ```sh
 python verify.py --hash
+python -I -B validation/errata/run.py
+python -I -B validation/errata/lean_check.py
 python verify.py --lean
 python verify.py --cpp
 python verify.py --cpp --full
@@ -32,7 +35,7 @@ Lean 模式会在临时目录复制声明模块，严格按 MODULES.txt 编译�
 
 ### 源码版本
 - verified-591/FriendInitialized.cpp：冻结的源级数学模型对应源码，始终保留原始哈希。
-- debug-reviewed/P2775-debug-parser-safe.cpp：工程候选，经过相对冻结版本的手工等价审计与独立对拍；新增输入防护和低内存逻辑未纳入冻结 Lean 形式化。
+- debug-reviewed/P2775-debug-parser-safe.cpp：工程候选，经过相对冻结版本的手工等价审计与独立对拍；新增输入防护和低内存逻辑未纳入冻结 Lean 形式化。 规范初态要求 `h[s]=1`。防护版遇到起点冲突会先将该位设为 1，冻结版拒绝冲突。该清洗是证明范围之外的扩展行为。
 - debug-reviewed/P2775-strict-input-diagnostic.cpp：仅用于诊断不符合题意的输入，不作为判题提交推荐。
 - [原始研究数据来源](https://byvoid.com/zhs/blog/lpf24-solution/)；不重分发评测数据或做数据特判。
 

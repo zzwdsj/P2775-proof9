@@ -1,0 +1,16 @@
+n=1 trees=1 cumulative=1 impossible=0
+n=2 trees=1 cumulative=9 impossible=2
+n=3 trees=1 cumulative=45 impossible=14
+n=4 trees=2 cumulative=301 impossible=98
+n=5 trees=3 cumulative=1501 impossible=458
+n=6 trees=6 cumulative=8413 impossible=2278
+corridor calls=1837 incoming labels dropped by gap=0
+seed=277509 exact=1 cases=100 impossible=42
+corridor calls=78 incoming labels dropped by gap=0
+seed=277509 exact=0 cases=100 impossible=24
+corridor calls=108 incoming labels dropped by gap=0
+seed=277509 targeted=100 impossible=0
+corridor calls=434 incoming labels dropped by gap=17032
+PASS extra-999-299-233-0.in 31755
+PASS extra-999-299-233-1.in 29597
+PASS independent C++ checks

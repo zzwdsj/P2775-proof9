@@ -1,0 +1,4 @@
+PASS 591 declared Lean sources, no extras
+PASS 84 local Markdown file links
+PASS embedded C++ blocks match original bytes
+PASS article prefixes and shared suffix match the replay
