@@ -1,0 +1,7 @@
+stored duplicate-four physical-board answer -1
+file parser-churn-999.in 11766 1909417c3d0707f622363347e11c196ae864786eabe01374f2e0bf45214426a3
+churn-999 diag-frozen.exe wall=0.1932 peakWS=5189632 MiB=4.949 peakPage=1318912 exit=0 stdout=b'3\r\n' stderr=b''
+churn-999 diag-safe.exe wall=0.2261 peakWS=5156864 MiB=4.918 peakPage=1310720 exit=0 stdout=b'3\r\n' stderr=b''
+churn-999 instrumented b'3' requests=132631 cumulative=151412060 peak_live=268804
+dfs-depth-999 diag-safe.exe wall=0.0125 peakWS=5033984 MiB=4.801 peakPage=1064960 exit=0 stdout=b'No solution!\r\n' stderr=b''
+EXTRA PASS

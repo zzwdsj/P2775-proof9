@@ -1,0 +1,51 @@
+P2775-debug-fixed.cpp 22958 e66fe65c9c5a9226b7581740bc54430940c378e4a7ea1fac0a3ee7c997e3ef02
+P2775-debug-parser-safe.cpp 25619 2778e252668ff9a6b599e8804fb22a7bade1567f16047fa412ab5cf1cd88332e
+file parser-physical-5.in 42 5fce537cd8f4538de29550b91a062dfecef3f6135ee5a99e2562755155464e38
+projection_count 3 three_int_buffers_min_bytes 36
+physical-5 diag-frozen.exe wall=0.0560 peakWS=5505024 MiB=5.250 peakPage=1019904 exit=0 stdout=b'2\r\n' stderr=b''
+physical-5 diag-safe.exe wall=0.0473 peakWS=5480448 MiB=5.227 peakPage=1007616 exit=0 stdout=b'2\r\n' stderr=b''
+file parser-repeated-5.in 2726 76089c145f9690c82741c93a499972f74d7cea4104eee789acba2674f4834d78
+projection_count 11289824 three_int_buffers_min_bytes 135477888
+repeated-5 diag-frozen.exe wall=0.9704 peakWS=140816384 MiB=134.293 peakPage=159727616 exit=0 stdout=b'2\r\n' stderr=b''
+repeated-5 diag-safe.exe wall=0.0113 peakWS=4988928 MiB=4.758 peakPage=999424 exit=0 stdout=b'2\r\n' stderr=b''
+rear-29-double diag-safe.exe wall=0.0122 peakWS=4976640 MiB=4.746 peakPage=978944 exit=0 stdout=b'No solution!\r\n' stderr=b''
+empty diag-safe.exe wall=0.0124 peakWS=4911104 MiB=4.684 peakPage=974848 exit=0 stdout=b'' stderr=b''
+header-eof diag-safe.exe wall=0.0155 peakWS=4939776 MiB=4.711 peakPage=970752 exit=0 stdout=b'' stderr=b''
+header-overflow diag-safe.exe wall=0.0180 peakWS=4939776 MiB=4.711 peakPage=974848 exit=0 stdout=b'' stderr=b''
+n0 diag-safe.exe wall=0.0188 peakWS=4943872 MiB=4.715 peakPage=970752 exit=0 stdout=b'' stderr=b'Invalid vertex count or endpoint\r\n'
+s-negative diag-safe.exe wall=0.0165 peakWS=4952064 MiB=4.723 peakPage=974848 exit=0 stdout=b'' stderr=b'Invalid vertex count or endpoint\r\n'
+t-upper diag-safe.exe wall=0.0162 peakWS=4947968 MiB=4.719 peakPage=974848 exit=0 stdout=b'' stderr=b'Invalid vertex count or endpoint\r\n'
+h2 diag-safe.exe wall=0.0136 peakWS=4947968 MiB=4.719 peakPage=966656 exit=0 stdout=b'' stderr=b'Invalid adjacency header\r\n'
+m-negative diag-safe.exe wall=0.0144 peakWS=4935680 MiB=4.707 peakPage=962560 exit=0 stdout=b'' stderr=b'Invalid adjacency header\r\n'
+m1000 diag-safe.exe wall=0.0122 peakWS=4960256 MiB=4.730 peakPage=987136 exit=0 stdout=b'' stderr=b'Invalid adjacency header\r\n'
+m-overflow diag-safe.exe wall=0.0119 peakWS=4947968 MiB=4.719 peakPage=974848 exit=0 stdout=b'' stderr=b'Invalid adjacency header\r\n'
+m-eof diag-safe.exe wall=0.0121 peakWS=4956160 MiB=4.727 peakPage=978944 exit=0 stdout=b'' stderr=b'Invalid adjacency header\r\n'
+row-eof diag-safe.exe wall=0.0115 peakWS=4943872 MiB=4.715 peakPage=978944 exit=0 stdout=b'' stderr=b'Invalid adjacency header\r\n'
+v-eof diag-safe.exe wall=0.0131 peakWS=4947968 MiB=4.719 peakPage=970752 exit=0 stdout=b'' stderr=b'Invalid adjacency endpoint\r\n'
+v-negative diag-safe.exe wall=0.0127 peakWS=4939776 MiB=4.711 peakPage=958464 exit=0 stdout=b'' stderr=b'Invalid adjacency endpoint\r\n'
+v-upper diag-safe.exe wall=0.0124 peakWS=4964352 MiB=4.734 peakPage=991232 exit=0 stdout=b'' stderr=b'Invalid adjacency endpoint\r\n'
+trailing-data diag-safe.exe wall=0.0113 peakWS=4964352 MiB=4.734 peakPage=978944 exit=0 stdout=b'0\r\n' stderr=b''
+isolated-self diag-safe.exe wall=0.0111 peakWS=4968448 MiB=4.738 peakPage=983040 exit=0 stdout=b'0\r\n' stderr=b''
+start-zero-same diag-safe.exe wall=0.0120 peakWS=4968448 MiB=4.738 peakPage=978944 exit=0 stdout=b'0\r\n' stderr=b''
+start-zero-adjacent diag-frozen.exe wall=0.0156 peakWS=4964352 MiB=4.734 peakPage=974848 exit=0 stdout=b'No solution!\r\n' stderr=b''
+start-zero-adjacent diag-safe.exe wall=0.0201 peakWS=4960256 MiB=4.730 peakPage=966656 exit=0 stdout=b'1\r\n' stderr=b''
+self-asym-only-reverse diag-safe.exe wall=0.0196 peakWS=4964352 MiB=4.734 peakPage=974848 exit=0 stdout=b'2\r\n' stderr=b''
+target-disconnected diag-safe.exe wall=0.0191 peakWS=4947968 MiB=4.719 peakPage=966656 exit=0 stdout=b'No solution!\r\n' stderr=b''
+cyclic-19 diag-safe.exe wall=0.0200 peakWS=4956160 MiB=4.727 peakPage=978944 exit=0 stdout=b'' stderr=b'Input component is not a tree; unsupported outside specified domain\r\n'
+cyclic-19-same diag-safe.exe wall=0.0217 peakWS=4968448 MiB=4.738 peakPage=983040 exit=0 stdout=b'0\r\n' stderr=b''
+irrelevant-cycle diag-safe.exe wall=0.0178 peakWS=4960256 MiB=4.730 peakPage=966656 exit=0 stdout=b'2\r\n' stderr=b''
+tree-16-k7 diag-safe.exe wall=0.0188 peakWS=8687616 MiB=8.285 peakPage=5173248 exit=0 stdout=b'5\r\n' stderr=b''
+tree-17-k6 diag-safe.exe wall=0.0218 peakWS=13406208 MiB=12.785 peakPage=9895936 exit=0 stdout=b'5\r\n' stderr=b''
+tree-17-k7 diag-safe.exe wall=0.0190 peakWS=4988928 MiB=4.758 peakPage=1040384 exit=0 stdout=b'5\r\n' stderr=b''
+tree-18-k5 diag-safe.exe wall=0.0250 peakWS=23371776 MiB=22.289 peakPage=19877888 exit=0 stdout=b'5\r\n' stderr=b''
+tree-18-k6 diag-safe.exe wall=0.0195 peakWS=4988928 MiB=4.758 peakPage=1036288 exit=0 stdout=b'5\r\n' stderr=b''
+tree-18-k12 diag-safe.exe wall=0.0256 peakWS=23339008 MiB=22.258 peakPage=19836928 exit=0 stdout=b'5\r\n' stderr=b''
+tree-19-k1 diag-safe.exe wall=0.0206 peakWS=4988928 MiB=4.758 peakPage=1032192 exit=0 stdout=b'3\r\n' stderr=b''
+file parser-cycle-18-k8.in 275 28aaa5fbbfe778090252cb7e9c1d255becbb08e51b8fb1e1fc821da5f8b47dc7
+cycle-18-k8 diag-safe.exe wall=0.1101 peakWS=26222592 MiB=25.008 peakPage=24092672 exit=0 stdout=b'No solution!\r\n' stderr=b''
+independent vacancy BFS seed=202612301 trees/unicyclic/arbitrary [40, 40, 40]
+file parser-entry-999.in 10774 962bcaa55e311f68479f28b50a838c14988ff6efeb8dbce8834da897b57a278c
+entry-999 diag-safe.exe wall=0.0187 peakWS=7835648 MiB=7.473 peakPage=4288512 exit=0 stdout=b'125252\r\n' stderr=b''
+repeated-999x999 diag-safe.exe wall=0.1011 peakWS=13623296 MiB=12.992 peakPage=14635008 exit=0 stdout=b'3\r\n' stderr=b''
+complete-999 diag-safe.exe wall=0.1585 peakWS=21942272 MiB=20.926 peakPage=19107840 exit=0 stdout=b'' stderr=b'Input component is not a tree; unsupported outside specified domain\r\n'
+PASS

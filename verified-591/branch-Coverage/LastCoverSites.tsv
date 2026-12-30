@@ -1,0 +1,429 @@
+line	region	active	statements_end	short_circuit	indices	text
+1	declarations	0	0	0	0	#include <algorithm>
+2	declarations	0	0	0	0	#include <cassert>
+3	declarations	0	0	0	0	#include <cstdlib>
+4	declarations	0	0	0	0	#include <iostream>
+5	declarations	0	0	0	0	#include <vector>
+6	declarations	0	0	0	0	#include <set>
+7	declarations	0	0	0	0	#include <tuple>
+8	declarations	1	1	0	0	using namespace std;
+9	declarations	0	0	0	0	
+10	declarations	1	0	0	0	namespace robot {
+11	declarations	1	1	0	0	using V = vector<int>;
+12	declarations	1	1	0	0	using Graph = vector<V>;
+13	declarations	1	1	0	0	constexpr int INF = 1000000000;
+14	len	1	1	0	0	int len(const V& a) { return (int)a.size(); }
+15	prefix	1	0	0	0	V prefix(V a) {
+16	prefix	1	1	0	0	sort(a.begin(),a.end());
+17	prefix	1	1	0	0	V p(1);
+18	prefix	1	1	0	0	for(int x:a) p.push_back(p.back()+x);
+19	prefix	1	1	0	0	return p;
+20	prefix	1	0	0	0	}
+21	branches	1	0	0	0	struct Branches {
+22	branches	1	1	0	1	V h[2];
+23	branches	1	1	0	0	void order() { for(V& a:h) sort(a.begin(),a.end()); }
+24	branches	1	1	0	2	int size() const { return len(h[0])+len(h[1]); }
+25	branches	1	1	0	1	int count() const { return len(h[1]); }
+26	adjust_sign	1	0	0	0	V adjust(int m,int& cost) const {
+27	adjust_sign	1	1	0	0	int out=count()-m;
+28	adjust_sign	1	0	0	0	if(out>=0) {
+29	adjust_positive	1	3	0	2	for(int i=0;i<out;i++) cost+=h[1][i];
+30	adjust_positive	1	1	0	2	return V(h[1].begin()+out,h[1].end());
+31	adjust_positive	1	0	0	0	}
+32	adjust_negative	1	1	0	1	V v=h[1];
+33	adjust_negative	1	3	0	4	for(int i=0;i<-out;i++) cost+=h[0][i],v.push_back(h[0][i]);
+34	adjust_negative	1	1	0	0	sort(v.begin(),v.end());
+35	adjust_negative	1	1	0	0	return v;
+36	adjust_negative	1	0	0	0	}
+37	adjust_negative	1	1	0	0	};
+38	row_storage	1	2	0	0	struct State { int a,l,b,need,val; };
+39	row_storage	1	2	0	0	struct Label { int a,val; };
+40	row_storage	1	0	0	0	struct Row {
+41	row_storage	1	1	0	0	int k,b,need,sz=0;
+42	row_storage	1	1	0	1	Label v[9]{};
+43	row_storage	0	0	0	0	#ifdef ROBOT_TEST
+44	row_storage	0	0	0	0	vector<Label> ref;
+45	row_storage	0	0	0	0	inline static long long discarded=0;
+46	row_storage	0	0	0	0	#endif
+47	row_construct	1	0	0	0	Row(int K,int B,int N):k(K),b(B),need(N){}
+48	add_search	1	0	0	0	void add(int a,int val,bool full) {
+49	add_search	0	0	0	0	#ifndef ROBOT_TEST
+50	add_search	1	1	0	0	(void)full;
+51	add_search	0	0	0	0	#endif
+52	add_search	0	0	0	0	#ifdef ROBOT_TEST
+53	add_search	0	0	0	0	if(full) {
+54	add_search	0	0	0	0	for(auto& z:ref) if(z.a==a) {z.val=min(z.val,val);return;}
+55	add_search	0	0	0	0	ref.push_back({a,val});
+56	add_search	0	0	0	0	return;
+57	add_search	0	0	0	0	}
+58	add_search	0	0	0	0	#endif
+59	add_search	1	1	0	0	int pos=0;
+60	add_search	1	1	1	1	while(pos<sz&&v[pos].a<a) ++pos;
+61	add_search	1	1	1	1	if(pos<sz&&v[pos].val<=val) return;
+62	add_min	1	1	1	0	int m=(a>=2&&k-a>=3)?val:INF;
+63	add_min	1	1	0	0	int h=0;
+64	add_min	1	1	1	1	while(h<sz&&v[h].a<2) ++h;
+65	add_min	1	1	1	2	if(h<sz&&k-v[h].a>=3) m=min(m,v[h].val);
+66	add_reject	1	0	2	0	if(a>=2&&k-a>=3&&val>=m+4) {
+67	add_reject	0	0	0	0	#ifdef ROBOT_TEST
+68	add_reject	0	0	0	0	++discarded;
+69	add_reject	0	0	0	0	#endif
+70	add_reject	1	1	0	0	return;
+71	add_reject	1	0	0	0	}
+72	add_compact	1	1	0	0	int j=0,p2=0;
+73	add_compact	1	2	0	0	for(int i=0;i<sz;i++) {
+74	add_compact	1	1	0	1	auto z=v[i];
+75	add_compact	1	1	1	0	if(z.a<=a&&z.val>=val) continue;
+76	add_compact	1	1	2	0	if(z.a>=2&&k-z.a>=3&&z.val>=m+4) continue;
+77	add_compact	1	1	0	0	p2+=(z.a<a);
+78	add_compact	1	1	0	1	v[j++]=z;
+79	add_compact	1	0	0	0	}
+80	add_insert	1	1	0	0	assert(j<9);
+81	add_insert	1	3	0	2	for(int i=j;i>p2;i--) v[i]=v[i-1];
+82	add_insert	1	1	0	1	v[p2]={a,val};
+83	add_insert	1	1	0	0	sz=j+1;
+84	add_insert	1	0	0	0	}
+85	add_insert	1	1	0	0	};
+86	solver_storage	1	0	0	0	struct Solver {
+87	solver_storage	1	1	0	0	const Graph& g;
+88	solver_storage	1	1	0	0	const V& h;
+89	solver_storage	1	1	0	0	int n,s,t,D, Kmax, Hmax, stride;
+90	solver_storage	1	1	0	0	V line,where,tasks,holes;
+91	solver_storage	1	1	0	0	vector<V> taskLB,holeLB;
+92	solver_storage	1	1	0	0	vector<Branches> side;
+93	solver_storage	1	1	0	0	vector<Row> rows;
+94	solver_storage	1	1	0	0	vector<State> cur;
+95	solver_storage	1	1	0	0	int answer=INF, budget=INF;
+96	solver_storage	1	1	0	0	int lowTry=0,highTry=0,lastLow=0,lastHigh=0;
+97	solver_storage	0	0	0	0	#ifdef ROBOT_TEST
+98	solver_storage	0	0	0	0	inline static long long batches=0, fallback=0;
+99	solver_storage	0	0	0	0	#endif
+100	solver_storage	1	1	0	0	bool full;
+101	solver_construct	1	0	0	0	Solver(const Graph& G,const V& H,int S,int T,bool ref=false):
+102	solver_construct	1	0	0	0	g(G),h(H),n(len(H)),s(S),t(T),D(0),full(ref) {}
+103	path	1	0	0	0	bool path(int u,int p) {
+104	path	1	1	0	0	line.push_back(u);
+105	path	1	1	0	0	if(u==t) return true;
+106	path	1	1	1	1	for(int v:g[u]) if(v!=p && path(v,u)) return true;
+107	path	1	1	0	0	line.pop_back();
+108	path	1	1	0	0	return false;
+109	path	1	0	0	0	}
+110	collect	1	0	0	0	void collect(Branches& r,int u,int p,int dep) {
+111	collect	1	1	0	2	r.h[h[u]].push_back(dep);
+112	collect	1	1	0	1	for(int v:g[u]) if(v!=p) collect(r,v,u,dep+1);
+113	collect	1	0	0	0	}
+114	id	1	0	0	0	int id(int k,int b,int need) const {
+115	id	1	1	0	0	return (need*(Kmax+1)+k)*stride+b+Hmax;
+116	id	1	0	0	0	}
+117	lower	1	0	0	0	int lower(int i,int k,int b) const {
+118	lower	1	1	0	6	return b>=0?taskLB[i][k+b]:taskLB[i][k]+holeLB[i][-b];
+119	lower	1	0	0	0	}
+120	save_gate	1	0	0	0	void save(int i,int a,int k,int b,int need,int val) {
+121	save_gate	1	1	1	0	if(budget<INF && val+lower(i,k,b)>budget) return;
+122	save_where	1	1	0	1	int& z=where[id(k,b,need)];
+123	save_where	1	0	0	0	if(z==-1) {
+124	save_where	1	1	0	0	z=(int)rows.size();
+125	save_where	1	1	0	0	rows.emplace_back(k,b,need);
+126	save_where	1	0	0	0	}
+127	save_add	1	1	0	1	rows[z].add(a,val+k+abs(b),full);
+128	save_add	1	0	0	0	}
+129	advance_clear	1	0	0	0	void advance() {
+130	advance_clear	1	1	0	0	cur.clear();
+131	advance_clear	1	1	0	0	if(cur.capacity()<rows.size()) cur.reserve(rows.size());
+132	advance_reset	1	0	0	0	for(auto& r:rows) {
+133	advance_reset	1	1	0	1	where[id(r.k,r.b,r.need)]=-1;
+134	advance_reset	0	0	0	0	#ifdef ROBOT_TEST
+135	advance_reset	0	0	0	0	if(full) {
+136	advance_reset	0	0	0	0	for(auto z:r.ref) cur.push_back({z.a,r.k-z.a,r.b,r.need,z.val});
+137	advance_reset	0	0	0	0	continue;
+138	advance_reset	0	0	0	0	}
+139	advance_reset	0	0	0	0	#endif
+140	advance_copy	1	2	0	0	for(int i=0;i<r.sz;i++) {
+141	advance_copy	1	1	0	1	auto z=r.v[i];
+142	advance_copy	1	1	0	0	cur.push_back({z.a,r.k-z.a,r.b,r.need,z.val});
+143	advance_copy	1	0	0	0	}
+144	advance_copy	1	0	0	0	}
+145	advance_retire	1	1	0	0	rows.clear();
+146	advance_retire	1	0	0	0	}
+147	advance_retire	0	0	0	0	
+148	entries_init	1	0	0	0	void entries() {
+149	entries_init	1	1	0	3	int w=line[1], H=side[0].count()+1, M=min(H+2,tasks[1])+1;
+150	entries_init	1	1	0	0	V init(6*M*M,INF);
+151	offer	1	0	0	1	auto offer=[&](int a,int l,int c,int need,int val) {
+152	offer	1	1	2	1	if(a+l>=M || max(c,need)>holes[1] || val+a+l+c>budget) return;
+153	offer	1	1	0	1	int& z=init[((2*c+need)*M+a)*M+l];
+154	offer	1	1	0	0	z=min(z,val+a+l+c);
+155	offer	1	1	0	0	};
+156	direct	1	1	0	2	V base=side[0].h[1];
+157	direct	1	1	0	0	base.push_back(0);
+158	direct	1	1	0	0	V p=prefix(base);
+159	direct	1	3	0	1	for(int l=0;l<len(p);l++) offer(0,l,0,0,p[l]);
+160	direct	0	0	0	0	
+161	fork_other	1	1	0	0	enum {G,S,F,Y,NONE};
+162	fork_other	1	0	0	1	auto fork=[&](int u,int parent,int root,int d,int blocked,int chainCost,bool probe) {
+163	fork_other	1	1	0	0	Branches other;
+164	fork_other	1	0	0	0	if(d) {
+165	fork_other	1	1	1	1	for(int v:g[s]) if(v!=w && v!=root) collect(other,v,s,1);
+166	fork_other	1	1	0	0	other.order();
+167	fork_other	1	0	0	0	}
+168	fork_other	0	0	0	0	
+169	fork_other	0	0	0	0	
+170	fork_seen	1	1	0	0	set<tuple<int,V,V>> seen;
+171	fork_inner	1	0	0	1	for(int y:g[u]) if(y!=parent) {
+172	fork_inner	1	1	0	0	Branches inner,peer;
+173	fork_inner	1	1	0	1	for(int v:g[y]) if(v!=u) collect(inner,v,y,1);
+174	fork_inner	1	1	0	0	inner.order();
+175	emplace	1	1	0	3	if(!seen.emplace(h[y],inner.h[0],inner.h[1]).second) continue;
+176	fork_peer	1	1	1	1	for(int v:g[u]) if(v!=parent && v!=y) collect(peer,v,u,1);
+177	fork_peer	1	1	0	0	peer.order();
+178	fork_peer	1	1	0	1	int y0=inner.count()+h[y];
+179	fork_m	1	2	0	0	for(int m=1;m<=inner.size()+1;m++) {
+180	fork_m	1	1	0	0	int remain=y0+peer.count()-blocked-m;
+181	fork_m	1	1	4	0	if(remain<0 || remain>peer.size() || (!probe && !d && m!=y0)) continue;
+182	cost_gate	1	1	0	0	int cost=2*(d+1+probe)+chainCost+abs(m-y0);
+183	cost_gate	1	1	0	0	if(cost>budget) continue;
+184	yy	1	1	0	0	V yy=inner.adjust(m-1,cost);
+185	yy	1	1	0	0	for(int& x:yy) ++x;
+186	yy	1	1	0	0	yy.insert(yy.begin(),1);
+187	gg	1	1	0	0	V gg=peer.adjust(remain,cost);
+188	gg	1	1	0	1	const V& ss=other.h[1];
+189	pay_loop	1	4	0	0	for(int r=0;r<=NONE;r++) for(int z=0;z<=NONE;z++) {
+190	guard_peer	1	1	1	0	if(r!=NONE && !peer.size()) continue;
+191	guard_other	1	1	2	0	if(z!=NONE && (!d || !other.size())) continue;
+192	guard_y	1	1	3	0	if((r==Y && !d) || (z==Y && r==NONE)) continue;
+193	counts	1	1	0	0	int cg=(r==G)+(z==G), cs=(r==S)+(z==S);
+194	counts	1	1	0	0	int cy=(r==Y)+(z==Y), c=(r==F)+(z==F);
+195	guard_fits	1	1	2	0	if(cg>len(gg) || cs>len(ss) || cy>len(yy)) continue;
+196	price	1	1	0	0	int price=cost+2*((r!=NONE)+(z!=NONE));
+197	price_g	1	3	0	1	for(int i=0;i<cg;i++) price+=gg[i];
+198	price_s	1	3	0	1	for(int i=0;i<cs;i++) price+=ss[i];
+199	price_y	1	3	0	1	for(int i=0;i<cy;i++) price+=yy[i];
+200	pay_tables	1	1	0	1	int payU[]={-1,d+1,d+1,3,0};
+201	pay_tables	1	1	0	1	int payS[]={d+1,-1,1,d+1,0};
+202	pay_tables	1	1	0	2	price+=payU[r]+payS[z];
+203	price_gate	1	1	0	0	if(price+c>budget) continue;
+204	grid_vectors	1	1	0	0	V ready,locked;
+205	grid_g	1	3	0	1	for(int i=cg;i<len(gg);i++) ready.push_back(gg[i]+d);
+206	grid_s	1	3	0	1	for(int i=cs;i<len(ss);i++) ready.push_back(ss[i]);
+207	grid_y	1	2	0	0	for(int i=cy;i<len(yy);i++)
+208	grid_y	1	1	1	1	(r!=NONE || z!=NONE ? ready:locked).push_back(yy[i]+d);
+209	grid_chain	1	1	0	0	locked.push_back(0);
+210	grid_chain	1	3	0	0	for(int i=1;i<=d;i++) (z!=NONE?ready:locked).push_back(i);
+211	grid_chain	1	1	0	0	if(r!=NONE) (z!=NONE?ready:locked).push_back(d+1);
+212	grid_chain	1	1	0	0	if(z!=NONE) locked.push_back(1);
+213	grid_prefix	1	1	0	0	V A=prefix(ready),L=prefix(locked);
+214	grid_a	1	2	2	1	for(int a=0;a<len(A) && a<M && price+A[a]+a+c<=budget;a++)
+215	grid_l	1	2	2	2	for(int l=0;l<len(L) && a+l<M && price+A[a]+L[l]+a+l+c<=budget;l++) {
+216	grid_value	1	1	0	2	int val=price+A[a]+L[l];
+217	grid_break	1	1	1	0	if(budget<INF && val+lower(0,a+l,-c)>budget) break;
+218	grid_offer	1	1	1	1	offer(a,l,c,probe && !h[w],val);
+219	grid_offer	1	0	0	0	}
+220	grid_offer	1	0	0	0	}
+221	grid_offer	1	0	0	0	}
+222	grid_offer	1	0	0	0	}
+223	grid_offer	1	1	0	0	};
+224	shallow	1	0	0	1	if(g[s].size()>=3) {
+225	shallow	1	1	0	0	fork(s,w,-1,0,0,0,false);
+226	shallow	1	1	2	2	if(w!=t && (h[w] || holes[1])) fork(s,w,-1,0,0,0,true);
+227	shallow	1	0	0	0	}
+228	deep	1	0	0	1	for(int v:g[s]) if(v!=w) {
+229	deep	1	1	0	0	int u=v,par=s,d=1,blocked=0,sum=0;
+230	walk	1	0	0	1	while(g[u].size()==2) {
+231	walk	1	2	0	1	if(!h[u]) {blocked++;sum+=d;}
+232	walk	1	1	0	4	int next=g[u][0]^g[u][1]^par;
+233	walk	1	3	0	0	par=u;u=next;d++;
+234	walk	1	0	0	0	}
+235	endpoint	1	1	0	1	if(g[u].size()<3) continue;
+236	endpoint	1	2	0	1	if(!h[u]) {blocked++;sum+=d;}
+237	endpoint	1	1	0	0	fork(u,par,v,d,blocked,blocked*d-sum,false);
+238	endpoint	1	0	0	0	}
+239	sweep	1	6	0	0	for(int j=0;j<6;j++) for(int a=0;a<M;a++) for(int l=0;l<M;l++) {
+240	sweep	1	1	0	1	int val=init[(j*M+a)*M+l];
+241	sweep	1	1	0	0	if(val<INF) cur.push_back({a,l,-(j/2),j%2,val});
+242	sweep	1	0	0	0	}
+243	sweep	1	0	0	0	}
+244	station	1	0	0	0	void station(int i) {
+245	station	1	1	0	2	V p=prefix(side[i].h[1]);
+246	station	1	1	1	3	int C=len(p)-1,real=h[line[i]],canStop=(i<D && side[i].size());
+247	terminal	1	0	1	0	if(i==D && !full) {
+248	terminal	1	0	0	1	for(auto [a,l,b,need,v]:cur) {
+249	terminal	1	1	1	0	if(l || a>1) continue;
+250	terminal	1	1	1	0	int give=need,dc=give&&real,ds=give-dc;
+251	terminal	1	1	2	0	int own=(real||(i==1&&need))-dc;
+252	terminal	1	1	0	0	int m=1-a-b-own;
+253	terminal_update	1	0	1	0	if(m>=0&&m+ds<=C) {
+254	terminal_update	1	1	0	1	int val=v+p[m+ds]+give*(i-1);
+255	terminal_update	1	1	0	0	if(val<=budget) answer=min(answer,val);
+256	terminal_update	1	0	0	0	}
+257	terminal_update	1	0	0	0	}
+258	terminal_exit	1	1	0	0	cur.clear();
+259	terminal_exit	1	1	0	0	return;
+260	terminal_exit	1	0	0	0	}
+261	station_give	1	0	0	1	for(auto [a,l,b,need,v]:cur) {
+262	station_give	1	1	2	0	int center=real || (i==1 && need);
+263	station_give	1	2	0	0	for(int give=0;give<=need;give++) {
+264	station_give	1	1	1	0	int dc=give && real, ds=give-dc, N=need-give;
+265	station_give	1	1	0	2	int available=holes[i+1]-N, T=tasks[i+1];
+266	available	1	1	0	0	if(available<0) continue;
+267	available	1	1	0	0	int v0=v+give*(i-1);
+268	station_own	1	2	0	0	for(int own=full?0:center-dc;own<=center-dc;own++)
+269	station_stop	1	2	0	0	for(int stop=0;stop<=canStop;stop++) {
+270	station_stop	1	1	0	0	int cnt=1+stop;
+271	station_x	1	2	0	0	for(int x=0;x<=min(a,cnt);x++) {
+272	station_x	1	1	0	0	int a1=a-x+stop*l,k0=a+l-x;
+273	station_x	1	1	0	0	int b0=b+own-cnt+x;
+274	station_x	1	1	0	0	int minm=max(0,-available-b0);
+275	station_y	1	2	0	0	for(int y=0;y<=(i==D?0:cnt);y++) {
+276	station_y	1	1	0	0	int K=k0+y;
+277	station_y	1	1	0	0	if(K>T) break;
+278	station_range	1	1	0	0	int maxm=min(C-ds,T-K-b0);
+279	station_range	1	1	0	0	int extra=stop*3+(y==2);
+280	station_range	1	1	1	0	int dis=(stop && x<cnt)?2:0;
+281	station_m	1	2	0	0	for(int m=minm;m<=maxm;m++) {
+282	station_m	1	1	0	1	int fee=v0+p[m+ds]+extra-(m>0?dis:0);
+283	station_m	1	1	0	0	if(i==D) {if(fee<=budget) answer=min(answer,fee);}
+284	station_m	1	1	0	0	else save(i,a1,K,b0+m,N,fee);
+285	station_m	1	0	0	0	}
+286	station_m	1	0	0	0	}
+287	station_m	1	0	0	0	}
+288	station_m	1	0	0	0	}
+289	station_m	1	0	0	0	}
+290	station_m	1	0	0	0	}
+291	station_advance	1	1	0	0	advance();
+292	station_advance	1	0	0	0	}
+293	station_advance	0	0	0	0	
+294	corridor	1	0	0	0	void corridor(int i,int j) {
+295	corridor	0	0	0	0	#ifdef ROBOT_TEST
+296	corridor	0	0	0	0	++batches;
+297	corridor	0	0	0	0	#endif
+298	corridor	1	1	0	0	int first=i,r=j-i+1;
+299	corridor_first	1	1	1	2	while(first<=j && !h[line[first]]) first++;
+300	corridor_sum	1	1	0	0	int sum=0;
+301	corridor_sum	1	3	0	2	for(int u=i;u<=j;u++) sum+=h[line[u]];
+302	corridor_sum	0	0	0	0	
+303	corridor_sum	0	0	0	0	
+304	corridor_cache	1	1	0	0	int stride=2*n+1;
+305	corridor_cache	1	1	0	0	V cache;
+306	corridor_cache	1	1	1	0	if(r>=8 && cur.size()>=64) cache.assign(3*(r+1)*stride,-1);
+307	corridor_give	1	2	1	1	for(auto [a,l,b,need,v]:cur) for(int give=0;give<=int(need && first<=j);give++) {
+308	corridor_give	1	1	2	2	int A=max(a-r,0),B=b+sum+(i==1&&need&&!h[line[i]])-give-r+min(a,r);
+309	corridor_give	1	1	0	0	int z=min(a,r-1);
+310	corridor_give	1	1	0	0	int cost=v+give*(first-1)+l*(r-1)+z*a-z*(z+1)/2;
+311	corridor_slot	1	1	0	0	int slot=((need+give)*(r+1)+min(a,r))*stride+b+n;
+312	corridor_slot	1	1	0	1	int w=cache.empty()?-1:cache[slot];
+313	cache_miss	1	0	0	0	if(w<0) {
+314	cache_miss	1	1	0	0	w=0;
+315	cache_miss	1	1	0	0	int q=b;
+316	corridor_walk	1	2	0	0	for(int u=i;u<j;u++) {
+317	corridor_walk	1	1	3	2	int c=(h[line[u]] || (u==1 && need))-(give && u==first);
+318	corridor_walk	1	1	0	0	q+=c-1+(u-i<a);
+319	corridor_walk	1	1	0	0	w+=abs(q);
+320	corridor_walk	1	0	0	0	}
+321	cache_write	1	1	0	1	if(!cache.empty()) cache[slot]=w;
+322	cache_write	1	0	0	0	}
+323	corridor_limit	1	1	0	0	cost+=w;
+324	corridor_limit	1	1	0	1	int lim=min(r,tasks[j+1]-A-l-max(0,B));
+325	corridor_limit	1	1	0	1	if(max(0,-B)+need-give>holes[j+1]) continue;
+326	corridor_y	1	2	0	0	for(int y=0;y<=lim;y++) {
+327	corridor_y	1	1	0	0	int val=cost+y*(y-1)/2;
+328	corridor_gate	1	1	1	0	if(budget<INF && val+lower(j,A+l+y,B)>budget) break;
+329	corridor_gate	1	1	0	0	save(j,A,A+l+y,B,need-give,val);
+330	corridor_gate	1	0	0	0	}
+331	corridor_gate	1	0	0	0	}
+332	corridor_advance	1	1	0	0	advance();
+333	corridor_advance	1	0	0	0	}
+334	start	1	0	0	0	int run() {
+335	start	1	1	0	1	if(!h[s]) return -1;
+336	find_path	1	1	0	0	path(s,-1);
+337	find_path	1	1	0	0	D=len(line)-1;
+338	all_free	1	2	0	2	if(all_of(line.begin(),line.end(),[&](int u){return h[u];})) return D;
+339	setup_resize	1	1	0	0	side.resize(D+1);
+340	setup_resize	1	2	0	0	tasks.resize(D+2);holes.resize(D+2);
+341	setup_side	1	2	0	0	for(int i=D;i>=0;i--) {
+342	setup_side	1	0	3	4	for(int u:g[line[i]]) if((!i || u!=line[i-1]) && (i==D || u!=line[i+1]))
+343	setup_side	1	1	0	2	collect(side[i],u,line[i],1);
+344	setup_suffix	1	1	1	3	tasks[i]=tasks[i+1]+1+(i<D && side[i].size());
+345	setup_suffix	1	1	0	5	holes[i]=holes[i+1]+h[line[i]]+side[i].count();
+346	setup_suffix	1	0	0	0	}
+347	setup_where	1	3	0	2	Kmax=tasks[1];Hmax=holes[1];stride=Kmax+Hmax+1;
+348	setup_where	1	1	0	0	where.assign(2*(Kmax+1)*stride,-1);
+349	setup_where	0	0	0	0	
+350	setup_where	0	0	0	0	
+351	setup_tables	1	0	1	0	if(n>=80 && !full) {
+352	setup_tables	1	1	0	0	taskLB.assign(D+1,V(n+1));
+353	setup_tables	1	1	0	0	holeLB.assign(D+1,V(n+1));
+354	setup_row	1	2	0	0	for(int i=D-1;i>=0;i--) {
+355	setup_row	1	1	0	4	int T=tasks[i+1]-tasks[i+2],H=holes[i+1]-holes[i+2]+(i==0);
+356	setup_cell	1	2	0	0	for(int q=1;q<=n;q++) {
+357	setup_cell	1	1	0	4	taskLB[i][q]=q+taskLB[i+1][max(0,q-T)];
+358	setup_cell	1	1	0	4	holeLB[i][q]=q+holeLB[i+1][max(0,q-H)];
+359	setup_cell	1	0	0	0	}
+360	setup_cell	1	0	0	0	}
+361	setup_cell	1	0	0	0	}
+362	setup_cell	0	0	0	0	
+363	budget	1	1	1	0	budget=(n>=80 && !full)?n:INF;
+364	pass	1	2	0	0	for(;;) {
+365	pass	1	1	0	0	entries();
+366	dispatch	1	2	1	0	for(int i=1;i<=D && !cur.empty();) {
+367	dispatch	1	1	2	1	if(i==D || side[i].size() || full) station(i++);
+368	dispatch	1	0	0	0	else {
+369	corridor_end	1	1	0	0	int j=i;
+370	corridor_end	1	1	1	1	while(j+1<D && !side[j+1].size()) j++;
+371	corridor_end	1	1	0	0	corridor(i,j);
+372	trial_gate	1	0	5	0	if(n>=80 && !full && i==1 && j>=n/8 && !cur.empty() &&
+373	trial_gate	1	0	3	0	((lowTry<2 && budget==24*n)||(highTry<3 && budget==INF))) {
+374	score	1	1	0	0	int best=INF;
+375	score	1	0	0	0	for(auto z:cur) {
+376	score	1	1	0	0	int k=z.a+z.l;
+377	score	1	1	0	0	best=min(best,z.val+lower(j,k,z.b)-k-abs(z.b));
+378	score	1	0	0	0	}
+379	trial_bound	1	1	0	0	bool high=(budget==INF);
+380	trial_bound	1	1	0	0	int trial=high?highTry:lowTry;
+381	trial_bound	1	1	0	0	int delta=trial==0?n:(trial==1?3*n/2:3*n);
+382	trial_bound	1	1	0	0	int bound=max(high?max(24*n+1,lastHigh+n/2):max(6*n+1,lastLow+n/2),best+delta);
+383	tighten	1	0	0	0	if(bound<budget-n/2) {
+384	tighten	1	2	0	0	if(high) {++highTry;lastHigh=bound;}
+385	tighten	1	2	0	0	else {++lowTry;lastLow=bound;}
+386	tighten	1	1	0	0	budget=bound;
+387	tighten	1	1	0	0	int c=0;
+388	trim	1	0	0	0	for(auto z:cur) {
+389	trim	1	1	0	0	int k=z.a+z.l;
+390	trim	1	0	0	0	if(z.val+lower(j,k,z.b)-k-abs(z.b)<=budget)
+391	trim	1	1	0	1	cur[c++]=z;
+392	trim	1	0	0	0	}
+393	trim_resize	1	1	0	0	cur.resize(c);
+394	trim_resize	1	0	0	0	}
+395	trim_resize	1	0	0	0	}
+396	increment	1	1	0	0	i=j+1;
+397	increment	1	0	0	0	}
+398	increment	1	0	0	0	}
+399	exit	1	1	1	0	if(answer<INF || budget==INF) break;
+400	exit	0	0	0	0	#ifdef ROBOT_TEST
+401	exit	0	0	0	0	++fallback;
+402	exit	0	0	0	0	#endif
+403	retry	1	1	1	0	budget=(budget==n)?6*n:(budget==6*n||budget<24*n?24*n:INF);
+404	retry	1	0	0	0	}
+405	answer	1	1	0	0	return answer==INF?-1:answer+D;
+406	answer	1	0	0	0	}
+407	answer	1	1	0	0	};
+408	answer	1	0	0	0	}
+409	main	0	0	0	0	#ifndef ROBOT_TEST
+410	main	1	0	0	0	int main() {
+411	main	1	1	0	0	using namespace std;
+412	main	1	1	0	0	ios::sync_with_stdio(false);
+413	main	1	1	0	0	cin.tie(nullptr);
+414	main	1	1	0	0	int n,s,t;
+415	header	1	0	0	0	while(cin>>n>>s>>t) {
+416	input_buffers	1	1	0	0	robot::Graph g(n);
+417	input_buffers	1	1	0	0	robot::V h(n);
+418	input_rows	1	2	0	0	for(int i=0,m;i<n;i++) {
+419	input_rows	1	1	0	1	cin>>h[i]>>m;
+420	input_rows	1	1	0	1	g[i].resize(m);
+421	input_rows	1	1	0	1	for(int& v:g[i]) cin>>v;
+422	input_rows	1	0	0	0	}
+423	temporary	1	1	0	0	int ans=robot::Solver(g,h,s,t).run();
+424	output	1	1	0	0	if(ans<0) cout<<"No solution!\n";
+425	output	1	1	0	0	else cout<<ans<<'\n';
+426	output	1	0	0	0	}
+427	output	1	0	0	0	}
+428	output	0	0	0	0	#endif

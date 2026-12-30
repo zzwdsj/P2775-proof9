@@ -1,0 +1,16 @@
+Native stdin redirected, exact output required
+STRESS extra-999-299-233-0.in elapsed_ms=901 output=31755
+STRESS extra-999-299-233-1.in elapsed_ms=969 output=29597
+STRESS extra-999-333-221-0.in elapsed_ms=486 output=39073
+STRESS extra-999-333-221-1.in elapsed_ms=544 output=36319
+STRESS perf-comb-999.in elapsed_ms=809 output=916
+STRESS perf-cube-999.in elapsed_ms=294 output=52961
+STRESS perf-dense-999.in elapsed_ms=290 output=22405
+STRESS perf-fan-999.in elapsed_ms=567 output=20700
+STRESS perf-fork-999.in elapsed_ms=464 output=51206
+STRESS perf-late-999.in elapsed_ms=329 output=53212
+STRESS perf-many-999.in elapsed_ms=207 output=50781
+STRESS perf-path-999.in elapsed_ms=160 output=No solution!
+STRESS perf-probe-999.in elapsed_ms=108 output=5
+STRESS perf-star-999.in elapsed_ms=117 output=5
+STRESS perf-twins-999.in elapsed_ms=250 output=66346

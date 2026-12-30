@@ -1,0 +1,13 @@
+NORMALIZE 5 No solution!
+NORMALIZE 12 No solution!
+NORMALIZE 20 No solution!
+NORMALIZE 27 No solution!
+NORMALIZE 29 No solution!
+NORMALIZE 999 No solution!
+REJECT Invalid vertex count or endpoint
+REJECT Invalid adjacency header
+REJECT Invalid adjacency endpoint
+REJECT Invalid adjacency endpoint
+SMALL_CYCLE 1
+RANDOM_VALID 2000 PASS
+CASE_EQUAL 79

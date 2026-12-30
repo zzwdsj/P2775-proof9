@@ -1,0 +1,5 @@
+DotFinalObservedWitness.lean:16:35: warning: unused variable `bad`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'P2775Temporal.Scan.FinalIntegration.verified_final_observed_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

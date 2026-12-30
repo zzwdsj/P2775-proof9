@@ -1,0 +1,41 @@
+g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+TEST all 10
+n=1 trees=1 cumulative=1 impossible=0
+n=2 trees=1 cumulative=9 impossible=2
+n=3 trees=1 cumulative=45 impossible=14
+n=4 trees=2 cumulative=301 impossible=98
+n=5 trees=3 cumulative=1501 impossible=458
+n=6 trees=6 cumulative=8413 impossible=2278
+n=7 trees=11 cumulative=42909 impossible=10146
+n=8 trees=23 cumulative=231325 impossible=45622
+n=9 trees=47 cumulative=1205917 impossible=196318
+n=10 trees=106 cumulative=6633117 impossible=860170
+corridor calls=2724996 incoming labels dropped by gap=0
+TEST random 50000
+seed=277509 exact=1 cases=50000 impossible=22972
+corridor calls=35823 incoming labels dropped by gap=0
+TEST medium 5000
+seed=277509 exact=0 cases=5000 impossible=1437
+corridor calls=5981 incoming labels dropped by gap=11649
+TEST target 2000
+seed=277509 targeted=2000 impossible=6
+corridor calls=8624 incoming labels dropped by gap=292282
+STRESS extra-999-299-233-0.in ms=101 output=
+STRESS extra-999-299-233-1.in ms=27 output=
+STRESS extra-999-333-221-0.in ms=26 output=
+STRESS extra-999-333-221-1.in ms=33 output=
+STRESS perf-comb-999.in ms=28 output=
+STRESS perf-cube-999.in ms=29 output=
+STRESS perf-dense-999.in ms=30 output=
+STRESS perf-fan-999.in ms=33 output=
+STRESS perf-fork-999.in ms=29 output=
+STRESS perf-late-999.in ms=33 output=
+STRESS perf-many-999.in ms=25 output=
+STRESS perf-path-999.in ms=29 output=
+STRESS perf-probe-999.in ms=29 output=
+STRESS perf-star-999.in ms=25 output=
+STRESS perf-twins-999.in ms=30 output=

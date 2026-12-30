@@ -1,0 +1,410 @@
+same original b'0\r\n'
+same fixed b'0\r\n'
+stuck original b'No solution!\r\n'
+stuck fixed b'No solution!\r\n'
+one original b'1\r\n'
+one fixed b'1\r\n'
+slide original b'2\r\n'
+slide fixed b'2\r\n'
+turn original b'5\r\n'
+turn fixed b'5\r\n'
+input cases\comb-253-360-25-1.in
+fixed comb-253-360-25-1.in n=999 free=844 exit=0 seconds=0.0381 peakWS=6373376 peakPage=2871296 MiB=6.078 output=60440
+r6 comb-253-360-25-1.in n=999 free=844 exit=0 seconds=0.0557 peakWS=6721536 peakPage=3231744 MiB=6.410 output=60440
+n=999 s=0 t=743 cuts=253 maxRows=32 maxLabels=33 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=64 where=47421 suffix=342518 init=126 initial=26/0 maxPicks=120 allocations=3949 peakLive=1950304 peakBlock=8
+fixed-meter comb-253-360-25-1.in n=999 free=844 exit=0 seconds=0.0825 peakWS=6430720 peakPage=2875392 MiB=6.133 output=60440
+input cases\comb-262-360-96-1.in
+fixed comb-262-360-96-1.in n=999 free=791 exit=0 seconds=0.0341 peakWS=6373376 peakPage=2867200 MiB=6.078 output=50728
+r6 comb-262-360-96-1.in n=999 free=791 exit=0 seconds=0.0313 peakWS=6664192 peakPage=3117056 MiB=6.355 output=50728
+n=999 s=0 t=734 cuts=262 maxRows=28 maxLabels=29 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=55 where=41211 suffix=350453 init=126 initial=26/0 maxPicks=120 allocations=4039 peakLive=1956340 peakBlock=8
+fixed-meter comb-262-360-96-1.in n=999 free=791 exit=0 seconds=0.0327 peakWS=6459392 peakPage=2945024 MiB=6.160 output=50728
+input cases\comb-264-316-52-1.in
+fixed comb-264-316-52-1.in n=999 free=795 exit=0 seconds=0.0338 peakWS=6414336 peakPage=2899968 MiB=6.117 output=66374
+r6 comb-264-316-52-1.in n=999 free=795 exit=0 seconds=0.0292 peakWS=6762496 peakPage=3219456 MiB=6.449 output=66374
+n=999 s=0 t=732 cuts=264 maxRows=38 maxLabels=39 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=75 where=54901 suffix=344781 init=126 initial=26/0 maxPicks=120 allocations=4081 peakLive=1988220 peakBlock=8
+fixed-meter comb-264-316-52-1.in n=999 free=795 exit=0 seconds=0.0273 peakWS=6500352 peakPage=2977792 MiB=6.199 output=66374
+input cases\comb-264-332-70-1.in
+fixed comb-264-332-70-1.in n=999 free=793 exit=0 seconds=0.0354 peakWS=6410240 peakPage=2891776 MiB=6.113 output=60032
+r6 comb-264-332-70-1.in n=999 free=793 exit=0 seconds=0.0350 peakWS=6762496 peakPage=3244032 MiB=6.449 output=60032
+n=999 s=0 t=732 cuts=264 maxRows=34 maxLabels=35 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=67 where=49473 suffix=347916 init=126 initial=26/0 maxPicks=120 allocations=4073 peakLive=1979048 peakBlock=8
+fixed-meter comb-264-332-70-1.in n=999 free=793 exit=0 seconds=0.0462 peakWS=6463488 peakPage=2920448 MiB=6.164 output=60032
+input cases\comb-270-323-52-1.in
+fixed comb-270-323-52-1.in n=999 free=814 exit=0 seconds=0.0378 peakWS=6422528 peakPage=2908160 MiB=6.125 output=57205
+r6 comb-270-323-52-1.in n=999 free=814 exit=0 seconds=0.0342 peakWS=6791168 peakPage=3264512 MiB=6.477 output=57205
+n=999 s=0 t=726 cuts=270 maxRows=33 maxLabels=35 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=66 where=48790 suffix=354537 init=126 initial=26/0 maxPicks=119 allocations=4138 peakLive=2002224 peakBlock=8
+fixed-meter comb-270-323-52-1.in n=999 free=814 exit=0 seconds=0.0328 peakWS=6512640 peakPage=2990080 MiB=6.211 output=57205
+input cases\comb-270-377-107-1.in
+fixed comb-270-377-107-1.in n=999 free=813 exit=0 seconds=0.0370 peakWS=6402048 peakPage=2895872 MiB=6.105 output=35417
+r6 comb-270-377-107-1.in n=999 free=813 exit=0 seconds=0.0338 peakWS=6590464 peakPage=3035136 MiB=6.285 output=35417
+n=999 s=0 t=726 cuts=270 maxRows=20 maxLabels=22 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=39 where=29971 suffix=364772 init=126 initial=26/0 maxPicks=119 allocations=4111 peakLive=1967888 peakBlock=8
+fixed-meter comb-270-377-107-1.in n=999 free=813 exit=0 seconds=0.0379 peakWS=6443008 peakPage=2895872 MiB=6.145 output=35417
+input cases\comb-273-378-105-1.in
+fixed comb-273-378-105-1.in n=999 free=822 exit=0 seconds=0.0397 peakWS=6397952 peakPage=2891776 MiB=6.102 output=32042
+r6 comb-273-378-105-1.in n=999 free=822 exit=0 seconds=0.0341 peakWS=6586368 peakPage=3059712 MiB=6.281 output=32042
+n=999 s=0 t=723 cuts=273 maxRows=18 maxLabels=19 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=35 where=27121 suffix=369372 init=126 initial=26/0 maxPicks=120 allocations=4140 peakLive=1974600 peakBlock=8
+fixed-meter comb-273-378-105-1.in n=999 free=822 exit=0 seconds=0.0369 peakWS=6533120 peakPage=3031040 MiB=6.230 output=32042
+input cases\comb-279-339-60-1.in
+fixed comb-279-339-60-1.in n=999 free=840 exit=0 seconds=0.0472 peakWS=6434816 peakPage=2932736 MiB=6.137 output=41839
+r6 comb-279-339-60-1.in n=999 free=840 exit=0 seconds=0.0346 peakWS=6733824 peakPage=3203072 MiB=6.422 output=41839
+n=999 s=0 t=717 cuts=279 maxRows=25 maxLabels=27 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=49 where=37026 suffix=370419 init=126 initial=26/0 maxPicks=119 allocations=4220 peakLive=2017832 peakBlock=8
+fixed-meter comb-279-339-60-1.in n=999 free=840 exit=0 seconds=0.0336 peakWS=6533120 peakPage=3010560 MiB=6.230 output=41839
+input cases\comb-dense.in
+fixed comb-dense.in n=999 free=500 exit=0 seconds=0.0459 peakWS=6279168 peakPage=2711552 MiB=5.988 output=998
+r6 comb-dense.in n=999 free=500 exit=0 seconds=0.0504 peakWS=6283264 peakPage=2723840 MiB=5.992 output=998
+n=999 s=0 t=499 cuts=1 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=372754 init=60 initial=2/0 maxPicks=121 allocations=5040 peakLive=1804240 peakBlock=3072
+fixed-meter comb-dense.in n=999 free=500 exit=0 seconds=0.0468 peakWS=6348800 peakPage=2744320 MiB=6.055 output=998
+input cases\entry-370.in
+fixed entry-370.in n=999 free=681 exit=0 seconds=0.0316 peakWS=6098944 peakPage=2572288 MiB=5.816 output=48681
+r6 entry-370.in n=999 free=681 exit=0 seconds=0.0325 peakWS=6074368 peakPage=2564096 MiB=5.793 output=48681
+peak cut=0 stage=entries new=1255824 old_live=226596 hi=1482420
+n=999 s=0 t=370 cuts=4 maxRows=202 maxLabels=642 maxCount=4 sizeofRow=64 pages=1+1 maxUsedPair=262 where=52668 suffix=854 init=313956 initial=3008/0 maxPicks=558 allocations=1349 peakLive=1697516 peakBlock=2352
+fixed-meter entry-370.in n=999 free=681 exit=0 seconds=0.0335 peakWS=6152192 peakPage=2596864 MiB=5.867 output=48681
+input cases\entry-500.in
+fixed entry-500.in n=999 free=570 exit=0 seconds=0.0309 peakWS=7168000 peakPage=3645440 MiB=6.836 output=88315
+r6 entry-500.in n=999 free=570 exit=0 seconds=0.0280 peakWS=7135232 peakPage=3584000 MiB=6.805 output=88315
+peak cut=0 stage=entries new=2265480 old_live=238744 hi=2504224
+n=999 s=0 t=500 cuts=4 maxRows=265 maxLabels=852 maxCount=4 sizeofRow=64 pages=1+1 maxUsedPair=345 where=63796 suffix=1153 init=566370 initial=4049/0 maxPicks=753 allocations=1369 peakLive=2746576 peakBlock=2132
+fixed-meter entry-500.in n=999 free=570 exit=0 seconds=0.0330 peakWS=7208960 peakPage=3649536 MiB=6.875 output=88315
+input cases\entry-608.in
+fixed entry-608.in n=999 free=477 exit=0 seconds=0.0316 peakWS=6791168 peakPage=3264512 MiB=6.477 output=130601
+r6 entry-608.in n=999 free=477 exit=0 seconds=0.0257 peakWS=6692864 peakPage=3178496 MiB=6.383 output=130601
+peak cut=0 stage=entries new=1848672 old_live=252572 hi=2101244
+n=999 s=0 t=608 cuts=4 maxRows=314 maxLabels=1017 maxCount=4 sizeofRow=64 pages=1+1 maxUsedPair=410 where=70540 suffix=1398 init=462168 initial=2736/0 maxPicks=516 allocations=1394 peakLive=2358556 peakBlock=1948
+fixed-meter entry-608.in n=999 free=477 exit=0 seconds=0.0304 peakWS=6840320 peakPage=3276800 MiB=6.523 output=130601
+input cases\fan-end.in
+fixed fan-end.in n=999 free=998 exit=0 seconds=0.0201 peakWS=4997120 peakPage=1077248 MiB=4.766 output=2
+r6 fan-end.in n=999 free=998 exit=0 seconds=0.0203 peakWS=4997120 peakPage=1077248 MiB=4.766 output=2
+n=999 s=0 t=1 cuts=0 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=1 init=12 initial=1/0 maxPicks=0 allocations=1037 peakLive=192268 peakBlock=3992
+fixed-meter fan-end.in n=999 free=998 exit=0 seconds=0.0224 peakWS=5005312 peakPage=1077248 MiB=4.773 output=2
+input cases\fan-start.in
+fixed fan-start.in n=999 free=998 exit=0 seconds=0.0184 peakWS=5001216 peakPage=1089536 MiB=4.770 output=5
+r6 fan-start.in n=999 free=998 exit=0 seconds=0.0206 peakWS=5005312 peakPage=1097728 MiB=4.773 output=5
+n=999 s=0 t=1 cuts=0 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=1 init=12 initial=1/0 maxPicks=0 allocations=1061 peakLive=204364 peakBlock=3988
+fixed-meter fan-start.in n=999 free=998 exit=0 seconds=0.0272 peakWS=5021696 peakPage=1110016 MiB=4.789 output=5
+input cases\io-one.in
+fixed io-one.in n=2 free=2 exit=0 seconds=0.0209 peakWS=4972544 peakPage=958464 MiB=4.742 output=1
+r6 io-one.in n=2 free=2 exit=0 seconds=0.0202 peakWS=4972544 peakPage=974848 MiB=4.742 output=1
+n=2 s=1 t=0 cuts=0 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=0 init=0 initial=0/0 maxPicks=0 allocations=6 peakLive=76 peakBlock=8
+fixed-meter io-one.in n=2 free=2 exit=0 seconds=0.0231 peakWS=5005312 peakPage=966656 MiB=4.773 output=1
+input cases\io-same.in
+fixed io-same.in n=2 free=1 exit=0 seconds=0.0171 peakWS=4956160 peakPage=950272 MiB=4.727 output=0
+r6 io-same.in n=2 free=1 exit=0 seconds=0.0213 peakWS=4972544 peakPage=970752 MiB=4.742 output=0
+n=2 s=1 t=1 cuts=0 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=0 init=0 initial=0/0 maxPicks=0 allocations=5 peakLive=68 peakBlock=4
+fixed-meter io-same.in n=2 free=1 exit=0 seconds=0.0302 peakWS=4993024 peakPage=954368 MiB=4.762 output=0
+input cases\io-slide.in
+fixed io-slide.in n=3 free=2 exit=0 seconds=0.0225 peakWS=4976640 peakPage=966656 MiB=4.746 output=2
+r6 io-slide.in n=3 free=2 exit=0 seconds=0.0358 peakWS=4968448 peakPage=954368 MiB=4.738 output=2
+n=3 s=2 t=0 cuts=0 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=1 init=12 initial=1/0 maxPicks=0 allocations=31 peakLive=928 peakBlock=8
+fixed-meter io-slide.in n=3 free=2 exit=0 seconds=0.0228 peakWS=5009408 peakPage=970752 MiB=4.777 output=2
+input cases\io-stuck.in
+fixed io-stuck.in n=2 free=1 exit=0 seconds=0.0211 peakWS=4960256 peakPage=962560 MiB=4.730 output=No solution!
+r6 io-stuck.in n=2 free=1 exit=0 seconds=0.0204 peakWS=4960256 peakPage=962560 MiB=4.730 output=No solution!
+n=2 s=0 t=1 cuts=0 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=1 init=12 initial=0/0 maxPicks=0 allocations=27 peakLive=744 peakBlock=8
+fixed-meter io-stuck.in n=2 free=1 exit=0 seconds=0.0250 peakWS=4997120 peakPage=962560 MiB=4.766 output=No solution!
+input cases\io-turn.in
+fixed io-turn.in n=4 free=3 exit=0 seconds=0.0250 peakWS=4972544 peakPage=950272 MiB=4.742 output=5
+r6 io-turn.in n=4 free=3 exit=0 seconds=0.0181 peakWS=4976640 peakPage=966656 MiB=4.746 output=5
+n=4 s=0 t=1 cuts=0 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=1 init=12 initial=1/0 maxPicks=0 allocations=47 peakLive=1164 peakBlock=8
+fixed-meter io-turn.in n=4 free=3 exit=0 seconds=0.0223 peakWS=5017600 peakPage=970752 MiB=4.785 output=5
+input cases\long.in
+fixed long.in n=999 free=501 exit=0 seconds=0.0215 peakWS=5017600 peakPage=1265664 MiB=4.785 output=495516
+r6 long.in n=999 free=501 exit=0 seconds=0.0204 peakWS=5017600 peakPage=1286144 MiB=4.785 output=495516
+n=999 s=0 t=995 cuts=2 maxRows=4 maxLabels=4 maxCount=1 sizeofRow=64 pages=1+0 maxUsedPair=4 where=1014 suffix=1997 init=126 initial=12/0 maxPicks=3 allocations=1107 peakLive=366172 peakBlock=96
+fixed-meter long.in n=999 free=501 exit=0 seconds=0.0211 peakWS=5046272 peakPage=1282048 MiB=4.812 output=495516
+input cases\many.in
+fixed many.in n=999 free=451 exit=0 seconds=0.1384 peakWS=6414336 peakPage=2867200 MiB=6.117 output=1294
+r6 many.in n=999 free=451 exit=0 seconds=0.1410 peakWS=6676480 peakPage=3137536 MiB=6.367 output=1294
+n=999 s=0 t=498 cuts=496 maxRows=737 maxLabels=2155 maxCount=7 sizeofRow=64 pages=1+1 maxUsedPair=1423 where=36223 suffix=358761 init=126 initial=26/0 maxPicks=128 allocations=5123 peakLive=1944916 peakBlock=8
+fixed-meter many.in n=999 free=451 exit=0 seconds=0.1377 peakWS=6463488 peakPage=2875392 MiB=6.164 output=1294
+input cases\mixed-00.in
+fixed mixed-00.in n=999 free=400 exit=0 seconds=0.1634 peakWS=5906432 peakPage=2334720 MiB=5.633 output=1304
+r6 mixed-00.in n=999 free=400 exit=0 seconds=0.1543 peakWS=6201344 peakPage=2678784 MiB=5.914 output=1304
+n=999 s=0 t=403 cuts=381 maxRows=935 maxLabels=2946 maxCount=8 sizeofRow=64 pages=1+1 maxUsedPair=1786 where=60652 suffix=201778 init=6210 initial=377/0 maxPicks=204 allocations=4416 peakLive=1405772 peakBlock=20
+fixed-meter mixed-00.in n=999 free=400 exit=0 seconds=0.1629 peakWS=5971968 peakPage=2363392 MiB=5.695 output=1304
+input cases\mixed-01.in
+fixed mixed-01.in n=999 free=306 exit=0 seconds=0.2863 peakWS=6299648 peakPage=2801664 MiB=6.008 output=5300
+r6 mixed-01.in n=999 free=306 exit=0 seconds=0.3002 peakWS=6823936 peakPage=3346432 MiB=6.508 output=5300
+n=999 s=0 t=721 cuts=346 maxRows=3203 maxLabels=7872 maxCount=7 sizeofRow=64 pages=3+4 maxUsedPair=4943 where=78246 suffix=211376 init=3780 initial=287/0 maxPicks=280 allocations=3234 peakLive=1874668 peakBlock=12
+fixed-meter mixed-01.in n=999 free=306 exit=0 seconds=0.2719 peakWS=6361088 peakPage=2818048 MiB=6.066 output=5300
+input cases\mixed-02.in
+fixed mixed-02.in n=999 free=355 exit=0 seconds=0.2699 peakWS=6402048 peakPage=2891776 MiB=6.105 output=4204
+r6 mixed-02.in n=999 free=355 exit=0 seconds=0.2371 peakWS=7122944 peakPage=3624960 MiB=6.793 output=4204
+n=999 s=0 t=656 cuts=359 maxRows=2948 maxLabels=6368 maxCount=7 sizeofRow=64 pages=3+3 maxUsedPair=4768 where=110476 suffix=213887 init=18018 initial=665/0 maxPicks=332 allocations=3503 peakLive=1942072 peakBlock=12
+fixed-meter mixed-02.in n=999 free=355 exit=0 seconds=0.2453 peakWS=6459392 peakPage=2895872 MiB=6.160 output=4204
+input cases\mixed-03.in
+fixed mixed-03.in n=999 free=411 exit=0 seconds=0.1131 peakWS=5844992 peakPage=2285568 MiB=5.574 output=1181
+r6 mixed-03.in n=999 free=411 exit=0 seconds=0.1163 peakWS=6127616 peakPage=2617344 MiB=5.844 output=1181
+n=999 s=0 t=415 cuts=389 maxRows=768 maxLabels=2396 maxCount=7 sizeofRow=64 pages=1+1 maxUsedPair=1524 where=36223 suffix=222245 init=720 initial=107/0 maxPicks=170 allocations=4357 peakLive=1391044 peakBlock=20
+fixed-meter mixed-03.in n=999 free=411 exit=0 seconds=0.1181 peakWS=5918720 peakPage=2322432 MiB=5.645 output=1181
+input cases\mixed-04.in
+fixed mixed-04.in n=999 free=398 exit=0 seconds=0.2492 peakWS=6238208 peakPage=2748416 MiB=5.949 output=3363
+r6 mixed-04.in n=999 free=398 exit=0 seconds=0.2034 peakWS=6836224 peakPage=3375104 MiB=6.520 output=3363
+n=999 s=0 t=645 cuts=379 maxRows=2158 maxLabels=5099 maxCount=7 sizeofRow=64 pages=3+2 maxUsedPair=3648 where=69839 suffix=232131 init=6768 initial=395/0 maxPicks=203 allocations=3540 peakLive=1785768 peakBlock=16
+fixed-meter mixed-04.in n=999 free=398 exit=0 seconds=0.2090 peakWS=6295552 peakPage=2760704 MiB=6.004 output=3363
+input cases\mixed-05.in
+fixed mixed-05.in n=999 free=413 exit=0 seconds=0.1359 peakWS=5922816 peakPage=2355200 MiB=5.648 output=1284
+r6 mixed-05.in n=999 free=413 exit=0 seconds=0.1251 peakWS=6148096 peakPage=2617344 MiB=5.863 output=1284
+n=999 s=0 t=438 cuts=406 maxRows=825 maxLabels=2642 maxCount=8 sizeofRow=64 pages=1+1 maxUsedPair=1585 where=36950 suffix=235621 init=468 initial=80/0 maxPicks=159 allocations=4417 peakLive=1449620 peakBlock=24
+fixed-meter mixed-05.in n=999 free=413 exit=0 seconds=0.1371 peakWS=5992448 peakPage=2392064 MiB=5.715 output=1284
+input cases\mixed-06.in
+fixed mixed-06.in n=999 free=448 exit=0 seconds=0.0866 peakWS=5754880 peakPage=2211840 MiB=5.488 output=977
+r6 mixed-06.in n=999 free=448 exit=0 seconds=0.0926 peakWS=6074368 peakPage=2555904 MiB=5.793 output=977
+n=999 s=0 t=367 cuts=352 maxRows=586 maxLabels=1725 maxCount=7 sizeofRow=64 pages=1+1 maxUsedPair=1166 where=44911 suffix=188228 init=7056 initial=404/0 maxPicks=216 allocations=4240 peakLive=1285212 peakBlock=20
+fixed-meter mixed-06.in n=999 free=448 exit=0 seconds=0.0998 peakWS=5836800 peakPage=2256896 MiB=5.566 output=977
+input cases\mixed-07.in
+fixed mixed-07.in n=999 free=467 exit=0 seconds=0.0468 peakWS=5550080 peakPage=2068480 MiB=5.293 output=694
+r6 mixed-07.in n=999 free=467 exit=0 seconds=0.0463 peakWS=5799936 peakPage=2240512 MiB=5.531 output=694
+n=999 s=0 t=338 cuts=328 maxRows=253 maxLabels=650 maxCount=7 sizeofRow=64 pages=1+1 maxUsedPair=494 where=24527 suffix=179139 init=1260 initial=152/0 maxPicks=154 allocations=4263 peakLive=1164468 peakBlock=20
+fixed-meter mixed-07.in n=999 free=467 exit=0 seconds=0.0497 peakWS=5619712 peakPage=2105344 MiB=5.359 output=694
+input cases\mixed-08.in
+fixed mixed-08.in n=999 free=516 exit=0 seconds=0.0818 peakWS=5558272 peakPage=2023424 MiB=5.301 output=708
+r6 mixed-08.in n=999 free=516 exit=0 seconds=0.0652 peakWS=5779456 peakPage=2244608 MiB=5.512 output=708
+n=999 s=0 t=337 cuts=325 maxRows=282 maxLabels=705 maxCount=7 sizeofRow=64 pages=1+1 maxUsedPair=542 where=25996 suffix=170202 init=16650 initial=638/0 maxPicks=311 allocations=4183 peakLive=1135728 peakBlock=2940
+fixed-meter mixed-08.in n=999 free=516 exit=0 seconds=0.0551 peakWS=5677056 peakPage=2068480 MiB=5.414 output=708
+input cases\mixed-09.in
+fixed mixed-09.in n=999 free=492 exit=0 seconds=0.0448 peakWS=5447680 peakPage=1974272 MiB=5.195 output=577
+r6 mixed-09.in n=999 free=492 exit=0 seconds=0.0446 peakWS=5582848 peakPage=2019328 MiB=5.324 output=577
+n=999 s=0 t=307 cuts=303 maxRows=215 maxLabels=538 maxCount=6 sizeofRow=64 pages=1+1 maxUsedPair=418 where=17892 suffix=163830 init=468 initial=80/0 maxPicks=159 allocations=4183 peakLive=1073796 peakBlock=24
+fixed-meter mixed-09.in n=999 free=492 exit=0 seconds=0.0445 peakWS=5517312 peakPage=2007040 MiB=5.262 output=577
+input cases\mixed-10.in
+fixed mixed-10.in n=999 free=500 exit=0 seconds=0.1703 peakWS=6303744 peakPage=2801664 MiB=6.012 output=2119
+r6 mixed-10.in n=999 free=500 exit=0 seconds=0.1711 peakWS=6758400 peakPage=3260416 MiB=6.445 output=2119
+n=999 s=0 t=596 cuts=418 maxRows=1703 maxLabels=3990 maxCount=7 sizeofRow=64 pages=2+2 maxUsedPair=2848 where=62780 suffix=268150 init=8910 initial=458/0 maxPicks=217 allocations=3820 peakLive=1831332 peakBlock=16
+fixed-meter mixed-10.in n=999 free=500 exit=0 seconds=0.1950 peakWS=6356992 peakPage=2822144 MiB=6.062 output=2119
+input cases\mixed-11.in
+fixed mixed-11.in n=999 free=558 exit=0 seconds=0.0445 peakWS=5427200 peakPage=1884160 MiB=5.176 output=485
+r6 mixed-11.in n=999 free=558 exit=0 seconds=0.0334 peakWS=5484544 peakPage=1929216 MiB=5.230 output=485
+n=999 s=0 t=276 cuts=272 maxRows=130 maxLabels=270 maxCount=5 sizeofRow=64 pages=1+1 maxUsedPair=258 where=15671 suffix=136314 init=22446 initial=746/0 maxPicks=368 allocations=3988 peakLive=976260 peakBlock=2968
+fixed-meter mixed-11.in n=999 free=558 exit=0 seconds=0.0371 peakWS=5455872 peakPage=1888256 MiB=5.203 output=485
+input cases\mixed-12.in
+fixed mixed-12.in n=999 free=536 exit=0 seconds=0.0462 peakWS=5660672 peakPage=2179072 MiB=5.398 output=688
+r6 mixed-12.in n=999 free=536 exit=0 seconds=0.0495 peakWS=5869568 peakPage=2318336 MiB=5.598 output=688
+n=999 s=0 t=356 cuts=346 maxRows=257 maxLabels=662 maxCount=6 sizeofRow=64 pages=1+1 maxUsedPair=511 where=25996 suffix=189852 init=14490 initial=593/0 maxPicks=277 allocations=4176 peakLive=1215144 peakBlock=20
+fixed-meter mixed-12.in n=999 free=536 exit=0 seconds=0.0540 peakWS=5730304 peakPage=2211840 MiB=5.465 output=688
+input cases\mixed-13.in
+fixed mixed-13.in n=999 free=533 exit=0 seconds=0.0544 peakWS=5644288 peakPage=2162688 MiB=5.383 output=684
+r6 mixed-13.in n=999 free=533 exit=0 seconds=0.0457 peakWS=5898240 peakPage=2371584 MiB=5.625 output=684
+n=999 s=0 t=356 cuts=339 maxRows=282 maxLabels=729 maxCount=7 sizeofRow=64 pages=1+1 maxUsedPair=541 where=24527 suffix=190453 init=12096 initial=539/0 maxPicks=285 allocations=4184 peakLive=1211416 peakBlock=16
+fixed-meter mixed-13.in n=999 free=533 exit=0 seconds=0.0454 peakWS=5722112 peakPage=2203648 MiB=5.457 output=684
+input cases\mixed-14.in
+fixed mixed-14.in n=999 free=535 exit=0 seconds=0.1421 peakWS=6115328 peakPage=2564096 MiB=5.832 output=1273
+r6 mixed-14.in n=999 free=535 exit=0 seconds=0.0880 peakWS=6397952 peakPage=2867200 MiB=6.102 output=1273
+n=999 s=0 t=530 cuts=430 maxRows=656 maxLabels=1782 maxCount=7 sizeofRow=64 pages=1+1 maxUsedPair=1222 where=34040 suffix=287033 init=270 initial=53/0 maxPicks=152 allocations=4186 peakLive=1654464 peakBlock=16
+fixed-meter mixed-14.in n=999 free=535 exit=0 seconds=0.0834 peakWS=6184960 peakPage=2596864 MiB=5.898 output=1273
+input cases\mixed-15.in
+fixed mixed-15.in n=999 free=556 exit=0 seconds=0.0290 peakWS=5312512 peakPage=1839104 MiB=5.066 output=408
+r6 mixed-15.in n=999 free=556 exit=0 seconds=0.0342 peakWS=5349376 peakPage=1781760 MiB=5.102 output=408
+n=999 s=0 t=264 cuts=250 maxRows=67 maxLabels=124 maxCount=4 sizeofRow=64 pages=1+1 maxUsedPair=123 where=8236 suffix=130982 init=7956 initial=431/0 maxPicks=205 allocations=3918 peakLive=899712 peakBlock=28
+fixed-meter mixed-15.in n=999 free=556 exit=0 seconds=0.0301 peakWS=5373952 peakPage=1867776 MiB=5.125 output=408
+input cases\mixed-16.in
+fixed mixed-16.in n=999 free=591 exit=0 seconds=0.0882 peakWS=6209536 peakPage=2662400 MiB=5.922 output=1264
+r6 mixed-16.in n=999 free=591 exit=0 seconds=0.0843 peakWS=6553600 peakPage=3055616 MiB=6.250 output=1264
+n=999 s=0 t=552 cuts=424 maxRows=637 maxLabels=1838 maxCount=7 sizeofRow=64 pages=1+1 maxUsedPair=1272 where=40576 suffix=295290 init=7056 initial=404/0 maxPicks=216 allocations=3988 peakLive=1715804 peakBlock=20
+fixed-meter mixed-16.in n=999 free=591 exit=0 seconds=0.1059 peakWS=6275072 peakPage=2686976 MiB=5.984 output=1264
+input cases\mixed-17.in
+fixed mixed-17.in n=999 free=579 exit=0 seconds=0.0312 peakWS=5394432 peakPage=1835008 MiB=5.145 output=403
+r6 mixed-17.in n=999 free=579 exit=0 seconds=0.0391 peakWS=5382144 peakPage=1814528 MiB=5.133 output=403
+n=999 s=0 t=268 cuts=243 maxRows=77 maxLabels=172 maxCount=4 sizeofRow=64 pages=1+1 maxUsedPair=152 where=10471 suffix=132256 init=20916 initial=719/0 maxPicks=374 allocations=3824 peakLive=932380 peakBlock=2984
+fixed-meter mixed-17.in n=999 free=579 exit=0 seconds=0.0416 peakWS=5439488 peakPage=1863680 MiB=5.188 output=403
+input cases\mixed-18.in
+fixed mixed-18.in n=999 free=615 exit=0 seconds=0.0530 peakWS=6000640 peakPage=2478080 MiB=5.723 output=725
+r6 mixed-18.in n=999 free=615 exit=0 seconds=0.0655 peakWS=6205440 peakPage=2670592 MiB=5.918 output=725
+n=999 s=0 t=450 cuts=409 maxRows=215 maxLabels=537 maxCount=6 sizeofRow=64 pages=1+1 maxUsedPair=422 where=21583 suffix=275812 init=4218 initial=305/0 maxPicks=164 allocations=4383 peakLive=1550196 peakBlock=24
+fixed-meter mixed-18.in n=999 free=615 exit=0 seconds=0.0507 peakWS=6070272 peakPage=2510848 MiB=5.789 output=725
+input cases\mixed-19.in
+fixed mixed-19.in n=999 free=619 exit=0 seconds=0.0301 peakWS=5509120 peakPage=1941504 MiB=5.254 output=389
+r6 mixed-19.in n=999 free=619 exit=0 seconds=0.0361 peakWS=5455872 peakPage=1884160 MiB=5.203 output=389
+n=999 s=0 t=292 cuts=252 maxRows=37 maxLabels=67 maxCount=4 sizeofRow=64 pages=1+1 maxUsedPair=72 where=6743 suffix=152592 init=27936 initial=836/0 maxPicks=426 allocations=3862 peakLive=1030936 peakBlock=12288
+fixed-meter mixed-19.in n=999 free=619 exit=0 seconds=0.0330 peakWS=5558272 peakPage=1970176 MiB=5.301 output=389
+input cases\mixed-20.in
+fixed mixed-20.in n=999 free=660 exit=0 seconds=0.0563 peakWS=6066176 peakPage=2502656 MiB=5.785 output=852
+r6 mixed-20.in n=999 free=660 exit=0 seconds=0.0581 peakWS=6160384 peakPage=2641920 MiB=5.875 output=852
+n=999 s=0 t=468 cuts=395 maxRows=289 maxLabels=778 maxCount=7 sizeofRow=64 pages=1+1 maxUsedPair=560 where=28928 suffix=255288 init=34026 initial=926/0 maxPicks=466 allocations=3971 peakLive=1569664 peakBlock=2932
+fixed-meter mixed-20.in n=999 free=660 exit=0 seconds=0.0585 peakWS=6094848 peakPage=2506752 MiB=5.812 output=852
+input cases\mixed-21.in
+fixed mixed-21.in n=999 free=687 exit=0 seconds=0.0630 peakWS=6176768 peakPage=2650112 MiB=5.891 output=1119
+r6 mixed-21.in n=999 free=687 exit=0 seconds=0.0565 peakWS=6414336 peakPage=2895872 MiB=6.117 output=1119
+n=999 s=0 t=614 cuts=411 maxRows=436 maxLabels=1102 maxCount=7 sizeofRow=64 pages=1+1 maxUsedPair=768 where=28928 suffix=306905 init=1800 initial=188/0 maxPicks=172 allocations=3800 peakLive=1721572 peakBlock=16
+fixed-meter mixed-21.in n=999 free=687 exit=0 seconds=0.0601 peakWS=6238208 peakPage=2670592 MiB=5.949 output=1119
+input cases\mixed-22.in
+fixed mixed-22.in n=999 free=766 exit=0 seconds=0.0574 peakWS=6033408 peakPage=2465792 MiB=5.754 output=1463
+r6 mixed-22.in n=999 free=766 exit=0 seconds=0.0645 peakWS=6311936 peakPage=2801664 MiB=6.020 output=1463
+n=999 s=0 t=716 cuts=320 maxRows=683 maxLabels=1235 maxCount=7 sizeofRow=64 pages=1+1 maxUsedPair=1116 where=30391 suffix=261135 init=17556 initial=656/0 maxPicks=307 allocations=3052 peakLive=1558948 peakBlock=2928
+fixed-meter mixed-22.in n=999 free=766 exit=0 seconds=0.0683 peakWS=6090752 peakPage=2478080 MiB=5.809 output=1463
+input cases\mixed-23.in
+fixed mixed-23.in n=999 free=627 exit=0 seconds=0.0361 peakWS=5509120 peakPage=2011136 MiB=5.254 output=389
+r6 mixed-23.in n=999 free=627 exit=0 seconds=0.0307 peakWS=5521408 peakPage=1957888 MiB=5.266 output=389
+n=999 s=0 t=306 cuts=295 maxRows=39 maxLabels=71 maxCount=4 sizeofRow=64 pages=1+1 maxUsedPair=78 where=7490 suffix=169403 init=12096 initial=539/0 maxPicks=267 allocations=4037 peakLive=1054344 peakBlock=24
+fixed-meter mixed-23.in n=999 free=627 exit=0 seconds=0.0369 peakWS=5562368 peakPage=2039808 MiB=5.305 output=389
+input cases\multi.in
+fixed multi.in n=999 free=334 exit=0 seconds=0.0407 peakWS=5447680 peakPage=1982464 MiB=5.195 output=707
+r6 multi.in n=999 free=334 exit=0 seconds=0.0469 peakWS=5591040 peakPage=2023424 MiB=5.332 output=707
+n=999 s=0 t=336 cuts=331 maxRows=184 maxLabels=456 maxCount=6 sizeofRow=64 pages=1+1 maxUsedPair=357 where=16412 suffix=165581 init=126 initial=26/0 maxPicks=122 allocations=4586 peakLive=1077400 peakBlock=8
+fixed-meter multi.in n=999 free=334 exit=0 seconds=0.0416 peakWS=5513216 peakPage=1994752 MiB=5.258 output=707
+input cases\path-block.in
+fixed path-block.in n=999 free=998 exit=0 seconds=0.0185 peakWS=5005312 peakPage=1187840 MiB=4.773 output=No solution!
+r6 path-block.in n=999 free=998 exit=0 seconds=0.0187 peakWS=5001216 peakPage=1179648 MiB=4.770 output=No solution!
+n=999 s=0 t=998 cuts=1 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=3 init=24 initial=0/0 maxPicks=0 allocations=1034 peakLive=284048 peakBlock=8
+fixed-meter path-block.in n=999 free=998 exit=0 seconds=0.0248 peakWS=5025792 peakPage=1196032 MiB=4.793 output=No solution!
+input cases\path-open.in
+fixed path-open.in n=999 free=999 exit=0 seconds=0.0202 peakWS=5050368 peakPage=1040384 MiB=4.816 output=998
+r6 path-open.in n=999 free=999 exit=0 seconds=0.0196 peakWS=5038080 peakPage=1036288 MiB=4.805 output=998
+n=999 s=0 t=998 cuts=0 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=0 init=0 initial=0/0 maxPicks=0 allocations=1012 peakLive=42100 peakBlock=4096
+fixed-meter path-open.in n=999 free=999 exit=0 seconds=0.0220 peakWS=5029888 peakPage=987136 MiB=4.797 output=998
+input cases\rear.in
+fixed rear.in n=999 free=599 exit=0 seconds=0.0277 peakWS=7184384 peakPage=3624960 MiB=6.852 output=58492
+r6 rear.in n=999 free=599 exit=0 seconds=0.0274 peakWS=6762496 peakPage=3211264 MiB=6.449 output=58492
+peak cut=0 stage=entries new=1973160 old_live=238652 hi=2211812
+n=999 s=0 t=499 cuts=4 maxRows=840 maxLabels=2499 maxCount=3 sizeofRow=64 pages=1+1 maxUsedPair=1126 where=210674 suffix=1155 init=493290 initial=1597/0 maxPicks=528 allocations=1551 peakLive=2734288 peakBlock=1624
+fixed-meter rear.in n=999 free=599 exit=0 seconds=0.0287 peakWS=7245824 peakPage=3649536 MiB=6.910 output=58492
+input cases\reduced-985.in
+fixed reduced-985.in n=985 free=808 exit=0 seconds=0.0483 peakWS=6369280 peakPage=2859008 MiB=6.074 output=31020
+r6 reduced-985.in n=985 free=808 exit=0 seconds=0.0455 peakWS=6549504 peakPage=3010560 MiB=6.246 output=31020
+n=985 s=0 t=709 cuts=273 maxRows=18 maxLabels=19 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=35 where=26714 suffix=361728 init=126 initial=26/0 maxPicks=120 allocations=4126 peakLive=1938476 peakBlock=8
+fixed-meter reduced-985.in n=985 free=808 exit=0 seconds=0.0384 peakWS=6418432 peakPage=2875392 MiB=6.121 output=31020
+input cases\reduced-986.in
+fixed reduced-986.in n=986 free=809 exit=0 seconds=0.0400 peakWS=6369280 peakPage=2863104 MiB=6.074 output=31093
+r6 reduced-986.in n=986 free=809 exit=0 seconds=0.0347 peakWS=6553600 peakPage=3014656 MiB=6.250 output=31093
+n=986 s=0 t=710 cuts=273 maxRows=18 maxLabels=19 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=35 where=26751 suffix=362274 init=126 initial=26/0 maxPicks=120 allocations=4127 peakLive=1941088 peakBlock=8
+fixed-meter reduced-986.in n=986 free=809 exit=0 seconds=0.0402 peakWS=6426624 peakPage=2883584 MiB=6.129 output=31093
+input cases\reduced-987.in
+fixed reduced-987.in n=987 free=810 exit=0 seconds=0.0385 peakWS=6369280 peakPage=2863104 MiB=6.074 output=31166
+r6 reduced-987.in n=987 free=810 exit=0 seconds=0.0406 peakWS=6553600 peakPage=3014656 MiB=6.250 output=31166
+n=987 s=0 t=711 cuts=273 maxRows=18 maxLabels=19 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=35 where=26788 suffix=362820 init=126 initial=26/0 maxPicks=120 allocations=4128 peakLive=1943700 peakBlock=8
+fixed-meter reduced-987.in n=987 free=810 exit=0 seconds=0.0677 peakWS=6418432 peakPage=2875392 MiB=6.121 output=31166
+input cases\s210.in
+fixed s210.in n=999 free=758 exit=0 seconds=0.0247 peakWS=5038080 peakPage=1544192 MiB=4.805 output=17235
+r6 s210.in n=999 free=758 exit=0 seconds=0.0294 peakWS=5443584 peakPage=1900544 MiB=5.191 output=17235
+n=999 s=0 t=900 cuts=5 maxRows=244 maxLabels=564 maxCount=4 sizeofRow=64 pages=1+1 maxUsedPair=396 where=53780 suffix=4481 init=126 initial=26/0 maxPicks=389 allocations=1220 peakLive=638784 peakBlock=4
+fixed-meter s210.in n=999 free=758 exit=0 seconds=0.0264 peakWS=5054464 peakPage=1540096 MiB=4.820 output=17235
+input cases\s210b.in
+fixed s210b.in n=999 free=549 exit=0 seconds=0.0228 peakWS=5038080 peakPage=1552384 MiB=4.805 output=138436
+r6 s210b.in n=999 free=549 exit=0 seconds=0.0228 peakWS=5574656 peakPage=2048000 MiB=5.316 output=138436
+n=999 s=0 t=900 cuts=5 maxRows=286 maxLabels=654 maxCount=3 sizeofRow=64 pages=1+1 maxUsedPair=566 where=57001 suffix=4480 init=126 initial=26/0 maxPicks=193 allocations=1239 peakLive=651664 peakBlock=4
+fixed-meter s210b.in n=999 free=549 exit=0 seconds=0.0288 peakWS=5083136 peakPage=1560576 MiB=4.848 output=138436
+input cases\s220.in
+fixed s220.in n=999 free=708 exit=0 seconds=0.0367 peakWS=5578752 peakPage=2052096 MiB=5.320 output=34740
+r6 s220.in n=999 free=708 exit=0 seconds=0.0290 peakWS=7024640 peakPage=3665920 MiB=6.699 output=34740
+n=999 s=0 t=940 cuts=5 maxRows=1239 maxLabels=2638 maxCount=4 sizeofRow=64 pages=1+2 maxUsedPair=2254 where=167253 suffix=4341 init=126 initial=26/0 maxPicks=389 allocations=1403 peakLive=1161404 peakBlock=4
+fixed-meter s220.in n=999 free=708 exit=0 seconds=0.0279 peakWS=5640192 peakPage=2076672 MiB=5.379 output=34740
+input cases\s220b.in
+fixed s220b.in n=999 free=489 exit=0 seconds=0.0187 peakWS=5025792 peakPage=1028096 MiB=4.793 output=No solution!
+r6 s220b.in n=999 free=489 exit=0 seconds=0.0192 peakWS=4997120 peakPage=1015808 MiB=4.766 output=No solution!
+n=999 s=0 t=940 cuts=0 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=0 init=0 initial=0/0 maxPicks=0 allocations=1032 peakLive=119848 peakBlock=3764
+fixed-meter s220b.in n=999 free=489 exit=0 seconds=0.0224 peakWS=5013504 peakPage=1024000 MiB=4.781 output=No solution!
+input cases\s250.in
+fixed s250.in n=999 free=674 exit=0 seconds=0.0319 peakWS=5775360 peakPage=2301952 MiB=5.508 output=62258
+r6 s250.in n=999 free=674 exit=0 seconds=0.0298 peakWS=7610368 peakPage=4210688 MiB=7.258 output=62258
+n=999 s=0 t=994 cuts=5 maxRows=1365 maxLabels=3570 maxCount=4 sizeofRow=64 pages=2+2 maxUsedPair=2394 where=205604 suffix=4185 init=126 initial=26/0 maxPicks=389 allocations=1487 peakLive=1384876 peakBlock=4
+fixed-meter s250.in n=999 free=674 exit=0 seconds=0.0305 peakWS=5816320 peakPage=2306048 MiB=5.547 output=62258
+input cases\s250b.in
+fixed s250b.in n=999 free=425 exit=0 seconds=0.0172 peakWS=5009408 peakPage=1028096 MiB=4.777 output=No solution!
+r6 s250b.in n=999 free=425 exit=0 seconds=0.0233 peakWS=4997120 peakPage=1015808 MiB=4.766 output=No solution!
+n=999 s=0 t=994 cuts=0 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=0 init=0 initial=0/0 maxPicks=0 allocations=1026 peakLive=123700 peakBlock=3980
+fixed-meter s250b.in n=999 free=425 exit=0 seconds=0.0230 peakWS=5013504 peakPage=1036288 MiB=4.781 output=No solution!
+input cases\s300.in
+fixed s300.in n=999 free=792 exit=0 seconds=0.0207 peakWS=5095424 peakPage=1601536 MiB=4.859 output=14658
+r6 s300.in n=999 free=792 exit=0 seconds=0.0194 peakWS=5726208 peakPage=2215936 MiB=5.461 output=14658
+n=999 s=0 t=941 cuts=5 maxRows=375 maxLabels=939 maxCount=4 sizeofRow=64 pages=1+1 maxUsedPair=630 where=69860 suffix=4194 init=126 initial=26/0 maxPicks=389 allocations=1242 peakLive=705800 peakBlock=4
+fixed-meter s300.in n=999 free=792 exit=0 seconds=0.0238 peakWS=5140480 peakPage=1609728 MiB=4.902 output=14658
+input cases\s300b.in
+fixed s300b.in n=999 free=493 exit=0 seconds=0.0184 peakWS=5013504 peakPage=1024000 MiB=4.781 output=No solution!
+r6 s300b.in n=999 free=493 exit=0 seconds=0.0205 peakWS=5001216 peakPage=1011712 MiB=4.770 output=No solution!
+n=999 s=0 t=941 cuts=0 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=0 init=0 initial=0/0 maxPicks=0 allocations=1032 peakLive=119924 peakBlock=3768
+fixed-meter s300b.in n=999 free=493 exit=0 seconds=0.0233 peakWS=5017600 peakPage=1032192 MiB=4.785 output=No solution!
+input cases\s320.in
+fixed s320.in n=999 free=903 exit=0 seconds=0.0206 peakWS=5017600 peakPage=1351680 MiB=4.785 output=2828
+r6 s320.in n=999 free=903 exit=0 seconds=0.0283 peakWS=5021696 peakPage=1363968 MiB=4.789 output=2828
+n=999 s=0 t=875 cuts=3 maxRows=24 maxLabels=31 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=33 where=8085 suffix=4336 init=126 initial=26/0 maxPicks=385 allocations=1147 peakLive=452928 peakBlock=2920
+fixed-meter s320.in n=999 free=903 exit=0 seconds=0.0228 peakWS=5042176 peakPage=1372160 MiB=4.809 output=2828
+input cases\s320b.in
+fixed s320b.in n=999 free=584 exit=0 seconds=0.0199 peakWS=5025792 peakPage=1429504 MiB=4.793 output=168611
+r6 s320b.in n=999 free=584 exit=0 seconds=0.0234 peakWS=5332992 peakPage=1740800 MiB=5.086 output=168611
+n=999 s=0 t=875 cuts=4 maxRows=150 maxLabels=320 maxCount=3 sizeofRow=64 pages=1+1 maxUsedPair=292 where=26676 suffix=4335 init=126 initial=26/0 maxPicks=313 allocations=1193 peakLive=528248 peakBlock=484
+fixed-meter s320b.in n=999 free=584 exit=0 seconds=0.0338 peakWS=5046272 peakPage=1449984 MiB=4.812 output=168611
+input cases\s340.in
+fixed s340.in n=999 free=818 exit=0 seconds=0.0243 peakWS=5439488 peakPage=1908736 MiB=5.188 output=17575
+r6 s340.in n=999 free=818 exit=0 seconds=0.0317 peakWS=6643712 peakPage=3235840 MiB=6.336 output=17575
+n=999 s=0 t=980 cuts=5 maxRows=788 maxLabels=2047 maxCount=4 sizeofRow=64 pages=1+1 maxUsedPair=1373 where=137726 suffix=4181 init=126 initial=26/0 maxPicks=389 allocations=1341 peakLive=980920 peakBlock=4
+fixed-meter s340.in n=999 free=818 exit=0 seconds=0.0267 peakWS=5488640 peakPage=1908736 MiB=5.234 output=17575
+input cases\s340b.in
+fixed s340b.in n=999 free=479 exit=0 seconds=0.0178 peakWS=5013504 peakPage=1032192 MiB=4.781 output=No solution!
+r6 s340b.in n=999 free=479 exit=0 seconds=0.0152 peakWS=5013504 peakPage=1028096 MiB=4.781 output=No solution!
+n=999 s=0 t=980 cuts=0 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=0 init=0 initial=0/0 maxPicks=0 allocations=1030 peakLive=122696 peakBlock=3924
+fixed-meter s340b.in n=999 free=479 exit=0 seconds=0.0168 peakWS=5021696 peakPage=1040384 MiB=4.789 output=No solution!
+input cases\side.in
+fixed side.in n=999 free=666 exit=0 seconds=0.0201 peakWS=5025792 peakPage=1265664 MiB=4.793 output=98535
+r6 side.in n=999 free=666 exit=0 seconds=0.0210 peakWS=5025792 peakPage=1294336 MiB=4.793 output=98535
+n=999 s=0 t=831 cuts=2 maxRows=4 maxLabels=4 maxCount=1 sizeofRow=64 pages=1+0 maxUsedPair=4 where=2330 suffix=2165 init=126 initial=26/0 maxPicks=167 allocations=1127 peakLive=361544 peakBlock=6144
+fixed-meter side.in n=999 free=666 exit=0 seconds=0.0237 peakWS=5029888 peakPage=1265664 MiB=4.797 output=98535
+input cases\singleton-free.in
+fixed singleton-free.in n=999 free=1 exit=0 seconds=0.0177 peakWS=5001216 peakPage=1019904 MiB=4.770 output=No solution!
+r6 singleton-free.in n=999 free=1 exit=0 seconds=0.0176 peakWS=4988928 peakPage=1011712 MiB=4.758 output=No solution!
+n=999 s=0 t=998 cuts=0 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=0 init=0 initial=0/0 maxPicks=0 allocations=1022 peakLive=123988 peakBlock=3996
+fixed-meter singleton-free.in n=999 free=1 exit=0 seconds=0.0188 peakWS=5017600 peakPage=1036288 MiB=4.785 output=No solution!
+input cases\suffix.in
+fixed suffix.in n=999 free=998 exit=0 seconds=0.0497 peakWS=6778880 peakPage=3215360 MiB=6.465 output=501
+r6 suffix.in n=999 free=998 exit=0 seconds=0.0421 peakWS=6774784 peakPage=3219456 MiB=6.461 output=501
+n=999 s=0 t=500 cuts=1 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=497506 init=60 initial=2/0 maxPicks=119 allocations=5037 peakLive=2303344 peakBlock=3072
+fixed-meter suffix.in n=999 free=998 exit=0 seconds=0.0428 peakWS=6852608 peakPage=3248128 MiB=6.535 output=501
+input cases\tail-981-105.in
+fixed tail-981-105.in n=981 free=822 exit=0 seconds=0.0315 peakWS=6344704 peakPage=2842624 MiB=6.051 output=23492
+r6 tail-981-105.in n=981 free=822 exit=0 seconds=0.0382 peakWS=6508544 peakPage=2998272 MiB=6.207 output=23492
+n=981 s=0 t=705 cuts=273 maxRows=13 maxLabels=14 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=26 where=20258 suffix=364458 init=126 initial=26/0 maxPicks=120 allocations=4113 peakLive=1922452 peakBlock=8
+fixed-meter tail-981-105.in n=981 free=822 exit=0 seconds=0.0386 peakWS=6443008 peakPage=2920448 MiB=6.145 output=23492
+input cases\tail-981-110.in
+fixed tail-981-110.in n=981 free=817 exit=0 seconds=0.0388 peakWS=6336512 peakPage=2826240 MiB=6.043 output=23497
+r6 tail-981-110.in n=981 free=817 exit=0 seconds=0.0326 peakWS=6537216 peakPage=3035136 MiB=6.234 output=23497
+n=981 s=0 t=705 cuts=273 maxRows=13 maxLabels=14 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=26 where=20258 suffix=363923 init=126 initial=26/0 maxPicks=120 allocations=4113 peakLive=1920312 peakBlock=8
+fixed-meter tail-981-110.in n=981 free=817 exit=0 seconds=0.0363 peakWS=6406144 peakPage=2863104 MiB=6.109 output=23497
+input cases\tail-982-105.in
+fixed tail-982-105.in n=982 free=822 exit=0 seconds=0.0384 peakWS=6348800 peakPage=2834432 MiB=6.055 output=23954
+r6 tail-982-105.in n=982 free=822 exit=0 seconds=0.0320 peakWS=6541312 peakPage=3035136 MiB=6.238 output=23954
+n=982 s=0 t=706 cuts=273 maxRows=14 maxLabels=16 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=27 where=20996 suffix=364731 init=126 initial=26/0 maxPicks=119 allocations=4115 peakLive=1926776 peakBlock=8
+fixed-meter tail-982-105.in n=982 free=822 exit=0 seconds=0.0354 peakWS=6402048 peakPage=2863104 MiB=6.105 output=23954
+input cases\tail-982-110.in
+fixed tail-982-110.in n=982 free=817 exit=0 seconds=0.0374 peakWS=6340608 peakPage=2834432 MiB=6.047 output=23959
+r6 tail-982-110.in n=982 free=817 exit=0 seconds=0.0356 peakWS=6586368 peakPage=3080192 MiB=6.281 output=23959
+n=982 s=0 t=706 cuts=273 maxRows=14 maxLabels=16 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=27 where=20996 suffix=364196 init=126 initial=26/0 maxPicks=119 allocations=4115 peakLive=1924636 peakBlock=8
+fixed-meter tail-982-110.in n=982 free=817 exit=0 seconds=0.0429 peakWS=6402048 peakPage=2859008 MiB=6.105 output=23959
+input cases\tail-983-105.in
+fixed tail-983-105.in n=983 free=822 exit=0 seconds=0.0393 peakWS=6352896 peakPage=2846720 MiB=6.059 output=24418
+r6 tail-983-105.in n=983 free=822 exit=0 seconds=0.0373 peakWS=6533120 peakPage=3026944 MiB=6.230 output=24418
+n=983 s=0 t=707 cuts=273 maxRows=14 maxLabels=15 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=27 where=21025 suffix=365004 init=126 initial=26/0 maxPicks=120 allocations=4116 peakLive=1928264 peakBlock=8
+fixed-meter tail-983-105.in n=983 free=822 exit=0 seconds=0.0465 peakWS=6402048 peakPage=2854912 MiB=6.105 output=24418
+input cases\tail-983-110.in
+fixed tail-983-110.in n=983 free=817 exit=0 seconds=0.0330 peakWS=6344704 peakPage=2838528 MiB=6.051 output=24423
+r6 tail-983-110.in n=983 free=817 exit=0 seconds=0.0348 peakWS=6533120 peakPage=3022848 MiB=6.230 output=24423
+n=983 s=0 t=707 cuts=273 maxRows=14 maxLabels=15 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=27 where=21025 suffix=364469 init=126 initial=26/0 maxPicks=120 allocations=4116 peakLive=1926124 peakBlock=8
+fixed-meter tail-983-110.in n=983 free=817 exit=0 seconds=0.0326 peakWS=6443008 peakPage=2916352 MiB=6.145 output=24423
+input cases\tail-984-105.in
+fixed tail-984-105.in n=984 free=822 exit=0 seconds=0.0367 peakWS=6348800 peakPage=2842624 MiB=6.055 output=24883
+r6 tail-984-105.in n=984 free=822 exit=0 seconds=0.0365 peakWS=6537216 peakPage=3026944 MiB=6.234 output=24883
+n=984 s=0 t=708 cuts=273 maxRows=14 maxLabels=16 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=28 where=21765 suffix=365277 init=126 initial=26/0 maxPicks=119 allocations=4118 peakLive=1932596 peakBlock=8
+fixed-meter tail-984-105.in n=984 free=822 exit=0 seconds=0.0382 peakWS=6443008 peakPage=2920448 MiB=6.145 output=24883
+input cases\tail-984-110.in
+fixed tail-984-110.in n=984 free=817 exit=0 seconds=0.0341 peakWS=6352896 peakPage=2850816 MiB=6.059 output=24888
+r6 tail-984-110.in n=984 free=817 exit=0 seconds=0.0391 peakWS=6545408 peakPage=3026944 MiB=6.242 output=24888
+n=984 s=0 t=708 cuts=273 maxRows=14 maxLabels=16 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=28 where=21765 suffix=364742 init=126 initial=26/0 maxPicks=119 allocations=4118 peakLive=1930456 peakBlock=8
+fixed-meter tail-984-110.in n=984 free=817 exit=0 seconds=0.0360 peakWS=6438912 peakPage=2920448 MiB=6.141 output=24888
+input cases\tail-985-105.in
+fixed tail-985-105.in n=985 free=822 exit=0 seconds=0.0454 peakWS=6361088 peakPage=2854912 MiB=6.066 output=25350
+r6 tail-985-105.in n=985 free=822 exit=0 seconds=0.0330 peakWS=6545408 peakPage=3031040 MiB=6.242 output=25350
+n=985 s=0 t=709 cuts=273 maxRows=14 maxLabels=15 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=28 where=21765 suffix=365550 init=126 initial=26/0 maxPicks=120 allocations=4119 peakLive=1933968 peakBlock=8
+fixed-meter tail-985-105.in n=985 free=822 exit=0 seconds=0.0423 peakWS=6410240 peakPage=2859008 MiB=6.113 output=25350
+input cases\tail-985-110.in
+fixed tail-985-110.in n=985 free=817 exit=0 seconds=0.0547 peakWS=6348800 peakPage=2846720 MiB=6.055 output=25355
+r6 tail-985-110.in n=985 free=817 exit=0 seconds=0.0325 peakWS=6545408 peakPage=3031040 MiB=6.242 output=25355
+n=985 s=0 t=709 cuts=273 maxRows=14 maxLabels=15 maxCount=2 sizeofRow=64 pages=1+1 maxUsedPair=28 where=21765 suffix=365015 init=126 initial=26/0 maxPicks=120 allocations=4119 peakLive=1931828 peakBlock=8
+fixed-meter tail-985-110.in n=985 free=817 exit=0 seconds=0.0372 peakWS=6410240 peakPage=2863104 MiB=6.113 output=25355
+input cases\tight.in
+fixed tight.in n=999 free=572 exit=0 seconds=0.0411 peakWS=6348800 peakPage=2781184 MiB=6.055 output=925
+r6 tight.in n=999 free=572 exit=0 seconds=0.0451 peakWS=6348800 peakPage=2785280 MiB=6.055 output=925
+n=999 s=0 t=498 cuts=1 maxRows=0 maxLabels=0 maxCount=0 sizeofRow=64 pages=0+0 maxUsedPair=0 where=0 suffix=389081 init=126 initial=26/0 maxPicks=121 allocations=5077 peakLive=1869716 peakBlock=3072
+fixed-meter tight.in n=999 free=572 exit=0 seconds=0.0531 peakWS=6410240 peakPage=2818048 MiB=6.113 output=925
+input cases\two-fans.in
+fixed two-fans.in n=999 free=703 exit=0 seconds=0.0462 peakWS=5218304 peakPage=1662976 MiB=4.977 output=8265
+r6 two-fans.in n=999 free=703 exit=0 seconds=0.0340 peakWS=5128192 peakPage=1568768 MiB=4.891 output=8265
+n=999 s=0 t=416 cuts=3 maxRows=4 maxLabels=4 maxCount=1 sizeofRow=64 pages=1+1 maxUsedPair=6 where=2250 suffix=1468 init=89268 initial=1528/0 maxPicks=1359 allocations=1182 peakLive=746072 peakBlock=49152
+fixed-meter two-fans.in n=999 free=703 exit=0 seconds=0.0259 peakWS=5255168 peakPage=1687552 MiB=5.012 output=8265
+total 79 equal

@@ -1,0 +1,2 @@
+synthetic Row=64 vector=24 Branches=48 Best=20 State=20 Choice=24 ptr=8 solver=632
+K=500 W=751 rows=502002 strips=502002 pages=491+491 pointer_caps=512+512 init=754506 reset_passes=3

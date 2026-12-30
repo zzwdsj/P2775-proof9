@@ -1,0 +1,10 @@
+*.olean
+*.ilean
+*.exe
+*.o
+__pycache__/
+.venv/
+.lake/
+build/
+*.tmp
+.env

@@ -1,0 +1,9 @@
+valid sample PASS 3
+duplicate RE 3221226505   what():  Invalid initial state or degree
+asym RE 3221226505   what():  Invalid asymmetric adjacency
+invalid endpoint RE 3221226505   what():  Invalid adjacency endpoint or self loop
+truncated RE 3221226505   what():  Invalid or truncated adjacency endpoint
+start occupied RE 3221226505   what():  Invalid start: robot and obstacle on the same vertex
+cycle RE 3221226505   what():  Invalid number of edges for a tree
+extra input RE 3221226505   what():  Invalid trailing input after single test
+bad n RE 3221226505   what():  Invalid vertex count or endpoint

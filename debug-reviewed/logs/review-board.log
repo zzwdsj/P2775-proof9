@@ -1,0 +1,3 @@
+board=0 s=39 t=10 BFS_popped=326040 checked=9139 impossible=1 max=99 trials=9139 recovered=0 improved=0
+board=1 s=39 t=7 BFS_popped=59280 checked=9139 impossible=9139 max=0 trials=0 recovered=0 improved=0
+board=2 s=39 t=5 BFS_popped=365560 checked=9139 impossible=0 max=40 trials=9139 recovered=0 improved=0
