@@ -1,0 +1,123 @@
+CONTINUE after qualification-only patch
+Building AFStageReady
+'AFStageReady.full_length_position' depends on axioms: [propext]
+'AFStageReady.source_win_length' depends on axioms: [propext, Quot.sound]
+'AFStageReady.site_ready_keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageReady.site_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageReady.site_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageReady.site_anchor' depends on axioms: [propext, Quot.sound]
+'AFStageReady.terminal_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageReady.site_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFStageNormalizeCover
+'AFStageNormalizeCover.pre_stage_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageNormalizeCover.pre_stage_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFStageSound
+AFStageSound.lean:11:20: warning: unused variable `hi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'AFStageSound.active_writes_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFSourceFinish
+'P2775Temporal.AFBridge.fast_seed_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.fast_seed_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.finish_candidate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.finish_fold_budget' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.AFBridge.finish_best_budget' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.AFBridge.finish_best_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFSourceCausalFinal
+'P2775Temporal.AFBridge.global_write_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.causal_final_ordinary' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.AFBridge.causal_final_writes' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.AFBridge.source_final_pair_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.source_final_members' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.first_inbox_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFStageCausal
+AFStageCausal.lean:45:86: warning: The syntax is now 'structure S : Type extends P' rather than 'structure S extends P : Type'.
+
+The purpose of this change is to accommodate 'structure S extends toP : P' syntax for naming parent projections.
+'AFStageCausal.read_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageCausal.ready_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageCausal.causal_verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageCausal.causal_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageCausal.ready_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFStageOrdinaryCover
+'AFStageOrdinaryCover.ordinary_unit_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageOrdinaryCover.ordinary_progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageOrdinaryCover.unit_prefix_geometry' depends on axioms: [propext, Quot.sound]
+'AFStageOrdinaryCover.actual_unit_rows' does not depend on any axioms
+'AFStageOrdinaryCover.actual_unit_prefix' depends on axioms: [propext]
+'AFStageOrdinaryCover.site_anchor_small_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageOrdinaryCover.site_anchor_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageOrdinaryCover.site_anchor_debt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageOrdinaryCover.site_short_of_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFExactSelectorMatch
+'P2775Temporal.AFBridge.ordinary_rect_eq' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.AFBridge.ordinary_priority_eq' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.AFBridge.small_win_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.changed_congr' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.AFBridge.budget_priority_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.rounds_priority_calls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.select_four_priority_calls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.dispatch_calls_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.exact_ordinary_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFSourceOrdinaryMatch
+'P2775Temporal.AFBridge.batch_picks_selector_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.batch_labels_selector_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.station_selector_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.corridor_selector_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.countTrue_layers' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.AFBridge.source_station_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.source_side_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.source_pref_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.source_unit_len_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFSourceUnitInputs
+'P2775Temporal.AFBridge.event_exact_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.source_event_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.source_event_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.source_unit_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.source_ordinary_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFActualInitial
+'P2775Temporal.AFBridge.leading_ord' does not depend on any axioms
+'P2775Temporal.AFBridge.leading_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.leading_next' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.AFBridge.leading_actual_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.initial_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.initial_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.initial_real_and_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFActualFinish
+'P2775Temporal.AFBridge.source_event_out_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.source_final_cap_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.terminal_fee_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.source_candidate_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.finish_fold_bounds' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.AFBridge.source_finish_best_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.source_finish_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFStageGlobal
+'AFStageGlobal.source_local_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStageGlobal.source_local_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFOutputSpec
+'P2775Temporal.AFBridge.root_case_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.initial_site_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.final_real_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.final_ready_to_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.final_ready_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.output_from_all_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.finish_result_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.physical_terminal_if_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.source_output_sound_if_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.source_output_spec_if_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFStrictQuadratic
+'AFStrictQuadratic.exact_final_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStrictQuadratic.exact_final_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStrictQuadratic.exact_final_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStrictQuadratic.quadratic_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AFQuadraticTotal
+'AFStrictQuadratic.unified_result_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStrictQuadratic.actual_nontrivial_result_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStrictQuadratic.actual_root_result_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStrictQuadratic.quadratic_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStrictQuadratic.exact_final_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStrictQuadratic.exact_final_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStrictQuadratic.unified_result_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStrictQuadratic.actual_nontrivial_result_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFStrictQuadratic.actual_root_result_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.full_charge_exact_causal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.AFBridge.source_ordinary_calls_covered' depends on axioms: [propext, Classical.choice, Quot.sound]

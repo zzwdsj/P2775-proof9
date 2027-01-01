@@ -1,0 +1,7 @@
+'AFComplete.max_fold_bound' depends on axioms: [propext, Quot.sound]
+'AFComplete.stage_max_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFComplete.ticket_workspace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFComplete.ticket_max_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFComplete.lead_workspace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFComplete.logical_peak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFComplete.whole_result_time_space' depends on axioms: [propext, Classical.choice, Quot.sound]

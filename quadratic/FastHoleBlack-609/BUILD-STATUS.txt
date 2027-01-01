@@ -1,0 +1,1 @@
+CLEAN 609/609. Source-only independent 602 from empty cache plus 7 newly recompiled solely from those fresh dependencies; 3627+30 named axiom checks; no error/sorryAx. Lean 4.19.0 + Std. AFParamComplete.result_time_space accepted.

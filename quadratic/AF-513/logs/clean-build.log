@@ -1,0 +1,828 @@
+Building MatchingReplacement
+'P2775Matching.prepare_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Matching.compose' depends on axioms: [propext, Quot.sound]
+'P2775Matching.replacement_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Matching.prune_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Matching.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building StagedMatching
+'P2775Staged.staged_replacement' depends on axioms: [propext, Quot.sound]
+'P2775Staged.local_staged_execution' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building LocalReplacement
+'P2775Local.critical_local_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Local.full_local_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ActualMatching
+'P2775Actual.replace_actual_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Actual.matching_of_plan' depends on axioms: [propext, Quot.sound]
+'P2775Actual.replace_actual_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building TraceReplacement
+TraceReplacement.lean:128:5: warning: unused variable `fixedV`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'P2775Trace.Trace.split' depends on axioms: [propext, Quot.sound]
+'P2775Trace.staged_trace' depends on axioms: [propext, Quot.sound]
+'P2775Trace.local_trace_execution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Trace.full_trace_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Trace.critical_trace_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Trace.replace_actual_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Trace.replace_actual_critical_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Discrepancy
+Discrepancy.lean:30:5: warning: unused variable `ij`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+Discrepancy.lean:30:18: warning: unused variable `ix`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'P2775Discrepancy.simulate_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Discrepancy.equal_depth_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building TrajectoryGrammar
+'P2775Grammar.extend_down' depends on axioms: [propext]
+'P2775Grammar.extend_up' depends on axioms: [propext]
+'P2775Grammar.other_child_budget' depends on axioms: [propext, Quot.sound]
+'P2775Grammar.same_child_probe_budget' depends on axioms: [propext, Quot.sound]
+Building GlobalNormalization
+GlobalNormalization.lean:21:5: warning: unused variable `post`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'P2775Global.optimal_suffix' depends on axioms: [propext, Quot.sound]
+'P2775Global.no_shorter_block' depends on axioms: [propext, Quot.sound]
+'P2775Global.equal_depth_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Global.no_shorter_critical_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Global.trace_first' depends on axioms: [propext, Quot.sound]
+'P2775Global.canonical_from_local_exclusions' depends on axioms: [propext, Quot.sound]
+'P2775Global.reject_full_loop' depends on axioms: [propext, Quot.sound]
+'P2775Global.reject_critical_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building BridgeTrace
+'P2775BridgeTrace.triple_replace' depends on axioms: [propext, Quot.sound]
+'P2775BridgeTrace.no_initial_triple' depends on axioms: [propext, Quot.sound]
+'P2775BridgeTrace.normalize_with_two_obligations' depends on axioms: [propext, Quot.sound]
+Building BlockedDetour
+'P2775Blocked.replay_by_regions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Blocked.blocked_detour_replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Blocked.blocked_slides_color' depends on axioms: [propext]
+'P2775Blocked.blocked_primitive_detour_replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building MonotoneReorder
+'P2775Reorder.monotone_reorder' depends on axioms: [propext, Quot.sound]
+'P2775Reorder.straight_segment_of_spine' depends on axioms: [propext, Quot.sound]
+'P2775Reorder.straight_segment' depends on axioms: [propext, Quot.sound]
+Building TreeMetric
+'P2775Tree.four_point' depends on axioms: [propext, Quot.sound]
+'P2775Tree.branch_distance' depends on axioms: [propext, Quot.sound]
+'P2775Tree.avoid_outside_branch' depends on axioms: [propext, Quot.sound]
+'P2775Tree.cut_from_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Tree.fork_geometry' depends on axioms: [propext, Quot.sound]
+'P2775Tree.portal_metric' depends on axioms: [propext, Quot.sound]
+Building TreePath
+'P2775Tree.simple_is_geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Tree.projection_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Tree.projection_cut_of_spine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Tree.simple_walk_spine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ConcreteReorder
+'P2775Concrete.straight_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building PrimitiveRealization
+PrimitiveRealization.lean:14:5: warning: unused variable `hxv`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+PrimitiveRealization.lean:14:17: warning: unused variable `hxy`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'P2775Concrete.endpoint_exchange_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Concrete.macro_exchange_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Concrete.guarded_macro_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Concrete.primitive_as_guarded' depends on axioms: [propext, Quot.sound]
+'P2775Concrete.optimal_primitive_is_guarded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building RootedEncoding
+'P2775Tree.rooted_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Tree.rooted_separating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Tree.parent_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Tree.rooted_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Tree.rooted_edge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+RootedEncoding.lean:433:59: warning: unused variable `hx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+RootedEncoding.lean:434:5: warning: unused variable `hne`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'P2775Tree.child_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Tree.continue_leaves_subtree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building RootedNormalization
+'P2775Concrete.primitive_no_initial_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Concrete.primitive_normalize_two_obligations' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building WindowExtraction
+'P2775Concrete.extract_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ForkExclusion
+'P2775Concrete.regular_window_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ForkGrammar
+ForkGrammar.lean:51:29: warning: try 'simp at nontrivial' instead of 'simpa using nontrivial'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'P2775Concrete.other_window_shape' depends on axioms: [propext, Quot.sound]
+'P2775Concrete.exclude_other_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ProbeExtraction
+'P2775Concrete.extract_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Concrete.stationary_or_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Concrete.window_from_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building BlockedProbe
+'P2775Concrete.exclude_blocked_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building CriticalProbe
+'P2775Concrete.critical_exclusion_of_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building SameProbe
+'P2775Concrete.exclude_same_child_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Concrete.extend_down_only_triple' depends on axioms: [propext]
+'P2775Concrete.canonical_trajectory' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building DegreeTwo
+'P2775Concrete.no_degree_two_detour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Concrete.no_degree_two_subtrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Concrete.pivot_must_fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Concrete.no_probe_one_rear_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Concrete.canonical_optimum_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building TemporalSupply
+'P2775Temporal.initial_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.ready_head' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.ready_tail' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.filled_target_survives' depends on axioms: [propext]
+Building TimedScript
+'P2775Temporal.execute_script' depends on axioms: [propext, Quot.sound]
+Building TaskLifetimes
+'P2775Temporal.realize_lifetime_assignment' depends on axioms: [propext, Quot.sound]
+Building ParkingGeometry
+'P2775Temporal.straddling_park_avoids' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.initial_positive_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.strict_park_iff' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.earliest_park' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building LabelMatching
+'P2775Temporal.fix_all_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.labelled_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building LabelHistory
+LabelHistory.lean:126:42: warning: unused variable `aq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'P2775Temporal.history_from_transports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.fixed_through_window' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.same_label_separated' depends on axioms: [propext, Quot.sound]
+Building ServiceTracks
+'P2775Temporal.service_cost_bound' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.total_service_bound' depends on axioms: [propext, Quot.sound]
+Building TaskChains
+'P2775Temporal.build_task_chains' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building InitialLabels
+'P2775Temporal.initial_labelled_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.history_with_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.strict_release_from_windows' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.chain_initial_rear_delayed' depends on axioms: [propext, Quot.sound]
+Building SupplyIntegration
+'P2775Temporal.realize_initial_then_releases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.parking_script_geometry' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.release_epoch_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building SegmentSnapshots
+'P2775Temporal.normalize_all_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.snapshots_of_normalized' depends on axioms: [propext, Quot.sound]
+Building SpineFrames
+'P2775Temporal.frameWalk' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.frame_nodup' depends on axioms: [propext, Quot.sound]
+Building FrameLists
+FrameLists.lean:119:42: warning: unused variable `sp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+FrameLists.lean:165:40: warning: unused variable `sp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'P2775Temporal.frames_simple' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.frames_starts' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.frame_center_lifetime' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.frame_park_lifetime' depends on axioms: [propext, Quot.sound]
+Building RouteNecessity
+'P2775Temporal.necessary_route_chains' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building FrameFacts
+FrameFacts.lean:33:36: warning: unused variable `sp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'P2775Temporal.get_frame_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.frame_move_task' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.frame_after_park' depends on axioms: [propext]
+Building RouteScript
+'P2775Temporal.build_route_script' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building RouteSufficiency
+'P2775Temporal.sufficient_route_assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building RouteEquivalence
+'P2775Temporal.chains_to_assignment' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.route_budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.rooted_route_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building CanonicalRoute
+'P2775Temporal.ascent_spine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.canonical_split' depends on axioms: [propext]
+'P2775Temporal.straight_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.continue_parks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.up_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.canonical_to_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.budget_to_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.global_budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building FirstFork
+'P2775Temporal.locate_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.window_shape' depends on axioms: [propext, Quot.sound]
+Building ForkWindow
+'P2775Temporal.suffix_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.split_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.extract_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building SupplySwap
+'P2775Temporal.Transfer.apply_partial' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.fix_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.swap_at_child' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.pullback_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ForkTransport
+'P2775Temporal.child_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Crossing.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.split_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Crossing.relax' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building DeferredRoute
+'P2775Temporal.resume_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building SinglePark
+'P2775Temporal.park_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.prepare_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.single_park' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building DoublePark
+'P2775Temporal.redirect_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.two_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.redirected_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.prepare_relaxed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Truncation
+'P2775Temporal.realize_relaxed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Crossing.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.first_fork_budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.short_entry_split' depends on axioms: [propext]
+'P2775Temporal.short_is_entry' depends on axioms: [propext]
+'P2775Temporal.truncated_to_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.truncated_budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building EntryTransport
+'P2775Temporal.entry_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Delta.factor' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.Delta.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building EntryGeometry
+'P2775Temporal.stationary_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.probe_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building RearPreparation
+'P2775Temporal.rear_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ProbeDonation
+'P2775Temporal.separate_donation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.ProbePrep.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ProbePreparation
+'P2775Temporal.probe_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.probe_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building EligibleEntry
+'P2775Temporal.eligible_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building PreparedBudget
+'P2775Temporal.prepare_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.prepare_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.prepared_budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building EntryFlow
+'P2775Temporal.Delta.tree_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Delta.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building EntryCounts
+'P2775Temporal.child_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.probe_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.group_balance' depends on axioms: [propext, Quot.sound]
+Building DeepCounts
+'P2775Temporal.deep_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building DeepRegion
+'P2775Temporal.Deep.peers_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.child_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ChainFlow
+'P2775Temporal.Deep.flow_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Deep.chain_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building EdgePartition
+'P2775Temporal.deep_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building CutOptimal
+'P2775Temporal.Delta.directed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Delta.exact_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Delta.minimize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building NetPreparation
+'P2775Temporal.BalancedOn.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.RearBoard.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.ProbeBoard.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building NetBudget
+'P2775Temporal.RearBoard.deep_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.RearBoard.child_bill_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.ProbeBoard.probe_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.PreparedEntry.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.NetEntry.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.net_budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building NearestPrefix
+'P2775Temporal.prefix_tight' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.prefix_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building GroupExchange
+'P2775Temporal.nearest_import' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.GroupMove.credit_bound' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.GroupMove.export_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.GroupMove.import_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building GroupProjection
+'P2775Temporal.Delta.projectGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Delta.nearest_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AdjustedShape
+'P2775Temporal.choice_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Delta.choice_fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ParkingChoice
+'P2775Temporal.replace_parking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.peer_parking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Delta.nearest_park' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building DirectLocked
+'P2775Temporal.crossing_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.locked_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.direct_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.direct_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.direct_locked_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ResidualCuts
+'P2775Temporal.Delta.residual_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ResidualPath
+'P2775Temporal.Deep.stem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Stem.collapse' depends on axioms: [propext, Quot.sound]
+'P2775Temporal.Stem.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building PairTolls
+'P2775Temporal.Stem.below_tolls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Stem.pair_tolls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Stem.inner_tolls' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building EntryTolls
+'P2775Temporal.RearBoard.child_tolls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.ProbeBoard.probe_tolls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.RearBoard.deep_tolls' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building JointBoard
+'P2775Temporal.Layout.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Layout.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.ChosenGroups.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ForkLayout
+'P2775Temporal.shallow_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Deep.layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building AdjustedEntries
+'P2775Temporal.Deep.adjusted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.child_adjusted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.Donation.adjusted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building JointBound
+'P2775Temporal.TollWitness.joint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.TollWitness.full_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building TaggedRoute
+'P2775Temporal.tagged_fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.untag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.exact_tagged' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building DonorMap
+'P2775Temporal.exchange_inj' depends on axioms: [propext]
+'P2775Temporal.exchange_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P2775Temporal.spine_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Kernel
+'Audit.tm_of_monge' depends on axioms: [propext, Quot.sound]
+'Audit.left_mono' depends on axioms: [propext, Quot.sound]
+'Audit.pop_safe' depends on axioms: [propext, Quot.sound]
+'Audit.pop_zero' depends on axioms: [propext, Quot.sound]
+'Audit.full_safe' depends on axioms: [propext, Quot.sound]
+'Audit.restrict_left' does not depend on any axioms
+'Audit.interpolate' depends on axioms: [propext, Quot.sound]
+'Audit.norm_transpose' depends on axioms: [propext, Quot.sound]
+'Audit.threshold' depends on axioms: [propext, Quot.sound]
+'Audit.interval' depends on axioms: [propext, Quot.sound]
+'Audit.left_edge' depends on axioms: [propext, Quot.sound]
+'Audit.right_edge' depends on axioms: [propext, Quot.sound]
+'Audit.deque_pop' does not depend on any axioms
+'Audit.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.in_request' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.recovered_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Stack
+'Audit.Stack.push_spec' depends on axioms: [propext, Quot.sound]
+'Audit.Stack.sweep_spec' depends on axioms: [propext, Quot.sound]
+'Audit.Stack.reduce' depends on axioms: [propext, Quot.sound]
+Building Cursor
+'Round2.left_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.left_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.walk_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.scan_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Fill
+'Round2.answers_cons' depends on axioms: [propext, Quot.sound]
+'Round2.answers_tail' depends on axioms: [propext, Quot.sound]
+'Round2.answer_at' does not depend on any axioms
+'Round2.fill_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Compress
+'Round2.insert_ok' depends on axioms: [propext, Quot.sound]
+'Round2.compress_ok' depends on axioms: [propext, Quot.sound]
+'Round2.asc_snoc' depends on axioms: [propext, Quot.sound]
+'Round2.valid_top' depends on axioms: [propext, Quot.sound]
+'Round2.valid_asc' depends on axioms: [propext, Quot.sound]
+'Round2.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Bounds
+'Audit.Bounds.probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Bounds.twice' depends on axioms: [propext, Quot.sound]
+'Audit.Bounds.series_sum' depends on axioms: [propext, Quot.sound]
+'Audit.Bounds.all_scales' depends on axioms: [propext, Quot.sound]
+'Audit.Bounds.artificial' depends on axioms: [propext]
+'Audit.Bounds.per_segment' depends on axioms: [propext, Quot.sound]
+Building Smawk
+'Round2.double_step' depends on axioms: [propext, Quot.sound]
+'Round2.odd_tm' depends on axioms: [propext, Quot.sound]
+'Round2.child_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.visit_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.range_sorted' depends on axioms: [propext, Quot.sound]
+'Round2.view_tm' depends on axioms: [propext, Quot.sound]
+'Round2.view_eq' depends on axioms: [propext, Quot.sound]
+'Round2.empty_guard' depends on axioms: [propext, Quot.sound]
+'Round2.minima_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.minima_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Projection
+'Audit.Projection.combined' depends on axioms: [propext, Quot.sound]
+'Audit.Projection.descend' depends on axioms: [propext, Quot.sound]
+'Audit.Projection.cap' depends on axioms: [propext, Quot.sound]
+'Audit.Projection.project' depends on axioms: [propext, Quot.sound]
+'Audit.Projection.fee' depends on axioms: [propext, Quot.sound]
+'Audit.Projection.telescoping' depends on axioms: [propext, Quot.sound]
+'Audit.Projection.common_kernel' depends on axioms: [propext, Quot.sound]
+Building Extension
+'Round2.ext_inside' depends on axioms: [propext, Quot.sound]
+'Round2.ext_low' depends on axioms: [propext, Quot.sound]
+'Round2.ext_high' depends on axioms: [propext, Quot.sound]
+'Round2.ext_slope' depends on axioms: [propext, Quot.sound]
+'Round2.ext_convex' depends on axioms: [propext, Quot.sound]
+'Round2.batch_monge' depends on axioms: [propext, Quot.sound]
+'Round2.invalid_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.band_send' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.rect_of_monge' depends on axioms: [propext, Quot.sound]
+'Round2.filtered_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Prepare
+'Round2.tab_eq' depends on axioms: [propext, Quot.sound]
+'Round2.cache_at' depends on axioms: [propext, Quot.sound]
+'Round2.prepare_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.four_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.single_priority' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Bands
+'Round2.extrema' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.band_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.bands_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.seek_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.edges_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Deque
+'Round2.trim_ok' depends on axioms: [propext, Quot.sound]
+'Round2.expire_ok' depends on axioms: [propext, Quot.sound]
+'Round2.enqueue_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.front_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Paint
+'Round2.feed_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.paint_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.asc_filter' depends on axioms: [propext]
+'Round2.event_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.bucket_mem' depends on axioms: [propext, Quot.sound]
+'Round2.group_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Layers
+'Round2.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.filtered_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.used_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.layers_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.budget_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Selector
+'Round2.changed_iff' depends on axioms: [propext, Quot.sound]
+'Round2.rounds_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.four_empty' depends on axioms: [propext, Quot.sound]
+'Round2.select_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.winner_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round2.segment_charge' depends on axioms: [propext, Quot.sound]
+Building Dispatch
+'Bridge.sweep_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.smallWin_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.row_ok' depends on axioms: [propext, Quot.sound]
+'Bridge.big_top' depends on axioms: [propext, Quot.sound]
+Building Interface
+'Bridge.atQ_append' depends on axioms: [propext]
+'Bridge.change_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.round_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.flat_bound' depends on axioms: [propext, Quot.sound]
+'Bridge.by_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.dispatch_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Price
+'Bridge.shift_bound' depends on axioms: [propext, Quot.sound]
+'Bridge.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.fee_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Events
+'Bridge.options_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.option_reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.check_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.frame_order' depends on axioms: [propext, Quot.sound]
+'Bridge.callback_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.row_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Batch
+'Bridge.chain_monge' depends on axioms: [propext, Quot.sound]
+'Bridge.selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.cell' depends on axioms: [propext, Quot.sound]
+'Bridge.near_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.real_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.callback_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.four_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.write_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Reach
+'Bridge.write_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.positive' depends on axioms: [propext, Quot.sound]
+'Bridge.write_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.writes_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.realize' depends on axioms: [propext, Quot.sound]
+'Bridge.reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Interpolate
+'Bridge.RAM.earlier' depends on axioms: [propext, Quot.sound]
+'Bridge.RAM.cursor' depends on axioms: [propext, Quot.sound]
+'Bridge.RAM.last_walk' depends on axioms: [propext, Quot.sound]
+'Bridge.RAM.interp_ok' depends on axioms: [propext, Quot.sound]
+'Bridge.RAM.drive_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Schedule
+'Bridge.RAM.loaded_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.RAM.batch_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.paint_gap' depends on axioms: [propext, Quot.sound]
+'Bridge.columns_eq' depends on axioms: [propext, Quot.sound]
+'Bridge.group_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.prev_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building MergeRank
+'Bridge.local_min' depends on axioms: [propext, Quot.sound]
+'Bridge.merge_rank' depends on axioms: [propext, Quot.sound]
+Building Last
+'Bridge.RAM.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.RAM.last_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.RAM.last_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building BatchRows
+'Bridge.from_arrays' depends on axioms: [propext, Quot.sound]
+'Bridge.batchRows_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Pointers
+'Rows.old_step' depends on axioms: [propext, Quot.sound]
+'Rows.new_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.loop_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Prefix
+'Rows.finished' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.increment' depends on axioms: [propext, Quot.sound]
+'Rows.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.U_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building FrontierRow
+'Rows.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.earliest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.data_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.score_eq' depends on axioms: [propext, Quot.sound]
+'Rows.minimize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.total_eq' depends on axioms: [propext]
+Building Threshold
+'Rows.count_le' depends on axioms: [propext]
+'Rows.count_append' depends on axioms: [propext]
+'Rows.count_perm' depends on axioms: [propext, Quot.sound]
+'Rows.count_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.price_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.price_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.price_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.finite_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Marginal
+'Rows.same_q' depends on axioms: [propext, Quot.sound]
+'Rows.next_q' depends on axioms: [propext, Quot.sound]
+'Rows.total_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.total_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.delta_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.gap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Window
+'Rows.join_count' depends on axioms: [propext, Quot.sound]
+'Rows.join_size' depends on axioms: [propext, Quot.sound]
+'Rows.empty' depends on axioms: [propext, Quot.sound]
+'Rows.ordered_join' depends on axioms: [propext, Quot.sound]
+'Rows.source' depends on axioms: [propext, Quot.sound]
+'Rows.mass_window' depends on axioms: [propext, Quot.sound]
+'Rows.mass_mono' depends on axioms: [propext, Quot.sound]
+'Rows.anchor_window' depends on axioms: [propext, Quot.sound]
+'Rows.anchor_mono' depends on axioms: [propext, Quot.sound]
+'Rows.past_ok' depends on axioms: [propext, Quot.sound]
+'Rows.win_ok' depends on axioms: [propext, Quot.sound]
+'Rows.row_ok' depends on axioms: [propext, Quot.sound]
+Building OrderRows
+'Rows.exact_reach' depends on axioms: [propext, Quot.sound]
+'Rows.virtual_reach' depends on axioms: [propext, Quot.sound]
+'Rows.exact_order' depends on axioms: [propext, Quot.sound]
+'Rows.within' depends on axioms: [propext, Quot.sound]
+'Rows.across' depends on axioms: [propext, Quot.sound]
+'Rows.spaced' depends on axioms: [propext, Quot.sound]
+'Rows.terminal_ok' depends on axioms: [propext, Quot.sound]
+'Rows.low_ok' depends on axioms: [propext, Quot.sound]
+'Rows.chunk_mem' depends on axioms: [propext, Quot.sound]
+'Rows.colour_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ChainRows
+'Rows.ask_eq' depends on axioms: [propext]
+'Rows.chain_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.arrays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.families' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.segment_arrays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.segment_batchRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building StationRows
+'Rows.side_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.centres_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.slice_mass' depends on axioms: [propext, Quot.sound]
+'Rows.local_of_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rows.slice_arrays' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building StationDepth
+StationDepth.lean:3:5: error: unknown namespace 'P2775Tree'
+StationDepth.lean:4:5: error: unknown namespace 'P2775Global'
+StationDepth.lean:6:57: error: function expected at
+  PairList
+term has type
+  ?m.320
+StationDepth.lean:11:38: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  T
+has type
+  RootedTree
+StationDepth.lean:14:16: error: application type mismatch
+  List.map Prod.fst R
+argument
+  R
+has type
+  List Wire : Type ?u.1104
+but is expected to have type
+  List (?m.1636 × ?m.1637) : Type (max ?u.1634 ?u.1635)
+StationDepth.lean:14:33: error: function expected at
+  A
+term has type
+  Holes
+StationDepth.lean:10:38: error: function expected at
+  StationModes
+term has type
+  ?m.1190
+StationDepth.lean:11:10: error: function expected at
+  RearSpan
+term has type
+  ?m.1197
+StationDepth.lean:11:52: error: function expected at
+  Good
+term has type
+  ?m.1212
+StationDepth.lean:11:70: error: function expected at
+  ValidHoles
+term has type
+  ?m.1230
+StationDepth.lean:13:14: error: function expected at
+  rowStock
+term has type
+  ?m.1258
+StationDepth.lean:15:7: error: function expected at
+  SideAt
+term has type
+  ?m.1531
+StationDepth.lean:15:31: error: function expected at
+  SideAt
+term has type
+  ?m.1531
+StationDepth.lean:15:63: error: unsolved goals
+RootedTree : Sort ?u.1057
+Holes : Sort ?u.1087
+ParkEntry : Type ?u.1098
+Wire : Type ?u.1104
+Supply : Sort ?u.1127
+PairList : ?m.1055
+T : RootedTree
+s✝ w y n u a x✝⁶ i j k r z h✝ v : Nat
+A B D H J : Holes
+P Q : List ParkEntry
+L M N R U K I F : List Wire
+b : Supply
+p : sorry
+q : Option Nat
+c : List Nat
+s x h : Nat
+x✝⁵ : Sort u_1
+StationModes : x✝⁵
+x✝⁴ : Sort u_2
+RearSpan : x✝⁴
+x✝³ : Sort u_3
+Good : x✝³
+x✝² : Sort u_4
+ValidHoles : x✝²
+x✝¹ : Sort u_5
+rowStock : x✝¹
+x✝ : Sort u_6
+SideAt : x✝
+m : sorry
+sp : sorry
+ns : s ≠ sorry
+pk : sorry
+va : sorry
+flag : Bool
+⊢ (false, x) ∈ sorry ↔ ¬(false, x) ∈ List.map Prod.fst sorry ∧ sorry = true ∧ (sorry ∨ 1 < h ∧ sorry) ∧ flag = true
+StationDepth.lean:68:4: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  T
+has type
+  RootedTree
+StationDepth.lean:67:32: error: function expected at
+  Axis
+term has type
+  ?m.2569
+StationDepth.lean:68:47: error: unsolved goals
+RootedTree : Sort ?u.2436
+Holes : Sort ?u.2466
+ParkEntry : Type ?u.2477
+Wire : Type ?u.2483
+Supply : Sort ?u.2506
+PairList : ?m.2434
+T : RootedTree
+s w y n u a x i✝ j k r z h✝ v : Nat
+A B D H J : Holes
+P Q : List ParkEntry
+L M N R U K I F : List Wire
+b : Supply
+p : sorry
+q : Option Nat
+c : List Nat
+i h : Nat
+x✝ : Sort u_1
+Axis : x✝
+ax : sorry
+hi : i ≤ h
+⊢ sorry = h - i
+StationDepth.lean:73:4: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  T
+has type
+  RootedTree
+StationDepth.lean:73:27: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  T
+has type
+  RootedTree
+StationDepth.lean:72:30: error: function expected at
+  Axis
+term has type
+  ?m.3053
+StationDepth.lean:72:63: error: function expected at
+  SideAt
+term has type
+  ?m.3067
+StationDepth.lean:88:4: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  T
+has type
+  RootedTree
+StationDepth.lean:86:30: error: function expected at
+  Axis
+term has type
+  ?m.3602
+StationDepth.lean:87:9: error: function expected at
+  Parking
+term has type
+  ?m.3616
+StationDepth.lean:88:38: error: unsolved goals
+RootedTree : Sort ?u.3469
+Holes : Sort ?u.3499
+ParkEntry : Type ?u.3510
+Wire : Type ?u.3516
+Supply : Sort ?u.3539
+PairList : ?m.3467
+T : RootedTree
+s w y n u a x i✝ j k r z h✝ v : Nat
+A B D H J : Holes
+P Q : List ParkEntry
+L M N R U K I F : List Wire
+b : Supply
+p✝ : sorry
+q : Option Nat
+c : List Nat
+i h : Nat
+x✝¹ : Sort u_1
+Axis : x✝¹
+x✝ : Sort u_2
+Parking : x✝
+ax : sorry
+hi : i ≤ h
+p : sorry
+⊢ sorry = 1 + (h - i)
+StationDepth.lean:93:4: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  T
+has type
+  RootedTree
+StationDepth.lean:93:27: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  T
+has type
+  RootedTree
+StationDepth.lean:92:30: error: function expected at
+  Axis
+term has type
+  ?m.4166
+StationDepth.lean:92:64: error: function expected at
+  level
+term has type
+  ?m.4206
+StationDepth.lean:94:12: error: unknown identifier 'ascent'
+StationDepth.lean:94:25: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  T
+has type
+  RootedTree
+StationDepth.lean:93:72: error: unsolved goals
+RootedTree : Sort ?u.4033
+Holes : Sort ?u.4063
+ParkEntry : Type ?u.4074
+Wire : Type ?u.4080
+Supply : Sort ?u.4103
+PairList : ?m.4031
+T : RootedTree
+s w y n u a x i j k r z h✝ v : Nat
+A B D H J : Holes
+P Q : List ParkEntry
+L M N R U K I F : List Wire
+b : Supply
+p : sorry
+q : Option Nat
+c : List Nat
+h : Nat
+x✝¹ : Sort u_1
+Axis : x✝¹
+x✝ : Sort u_2
+level : x✝
+ax : sorry
+pos : 0 < h
+zero : sorry = 0
+⊢ sorry = sorry + (h - 1)
+StationDepth.lean:106:14: error: unknown constant 'StationModes.initial_row'
+'P2775Temporal.Axis.center_depth' depends on axioms: [sorryAx]
+'P2775Temporal.Axis.side_depth' depends on axioms: [sorryAx]
+'P2775Temporal.Axis.park_depth' depends on axioms: [sorryAx]
+'P2775Temporal.Axis.turn_depth' depends on axioms: [sorryAx]
+Exception: <local-build-directory>:16
+Line |
+  16 |  … .lean'); if ($LASTEXITCODE -ne 0) {throw "Compile failed: $m"} } fina …
+     |                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Compile failed: StationDepth

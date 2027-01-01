@@ -1,0 +1,46 @@
+BASE CLEAN 602/602
+BUILD AFParamPeakWrites
+'AFParamPeakWrites.event_ticket_writes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamPeakWrites.total_writes' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AFParamPeakWrites
+BUILD AFParamPeakOrdinary
+'AFParamPeakOrdinary.groups_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamPeakOrdinary.calls_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamPeakOrdinary.calls_cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamPeakOrdinary.lead_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamPeakOrdinary.totals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamPeakOrdinary.scratch' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AFParamPeakOrdinary
+BUILD AFParamPeakTicket
+'AFParamPeakTicket.extent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamPeakTicket.slice_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamPeakTicket.tape_bound' depends on axioms: [propext, Quot.sound]
+'AFParamPeakTicket.actual_tape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamPeakTicket.actual_parking' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AFParamPeakTicket
+BUILD AFParamPeakStage
+'AFParamPeakStage.event_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamPeakStage.workspace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamPeakStage.final_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AFParamPeakStage
+BUILD AFParamPeakHigh
+'AFParamPeakHigh.scratch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamPeakHigh.ticket_workspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AFParamPeakHigh
+BUILD AFParamPeakEntry
+'AFParamPeakEntry.grid_bound' depends on axioms: [propext, Quot.sound]
+'AFParamPeakEntry.rank_cells' depends on axioms: [propext, Quot.sound]
+'AFParamPeakEntry.prefix_cells' depends on axioms: [propext, Quot.sound]
+'AFParamPeakEntry.column_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamPeakEntry.entry_workspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AFParamPeakEntry
+BUILD AFParamComplete
+'AFParamComplete.stage_max_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamComplete.ticket_max_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamComplete.lead_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamComplete.schedule_words_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamComplete.core_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamComplete.peak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AFParamComplete.result_time_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AFParamComplete
+CLEAN 7/7; combined base+new 609/609
